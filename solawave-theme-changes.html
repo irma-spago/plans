@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solawave Theme Changes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--mint:#54e399;--mint-light:#7eefc1;--mint-dark:#1a7a4a;--mint-wash:#e3f7ec;--amber:#e8a13a;--amber-wash:#fbf0dd;--amber-dark:#8a5a12;--rose:#b4233c;--rose-wash:#fbe7ea;--ink:#051f21;--paper:#f6f9f8;--card:#fff;--sunken:#edf2f0;--line:#dfe6e4;--muted:#56696a;--faint:#7b8d8c;
+--sans:Geist,"Helvetica Neue",Arial,sans-serif;--label:Manrope,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--col:760px;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 var(--sans);overflow-x:clip}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--mint-dark);outline-offset:3px;border-radius:4px}
+code{font-family:var(--mono);font-size:.84em;background:var(--sunken);border:1px solid var(--line);border-radius:5px;padding:1px 6px;overflow-wrap:anywhere}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ink)}
+.top{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px);z-index:20;background:var(--ink);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.top-in{max-width:calc(var(--col) + 32px);margin:auto;height:64px;display:flex;align-items:center;gap:var(--g,32px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.04em;text-decoration:none;flex:0 0 auto}
+.nav{display:flex;justify-content:flex-end;margin-left:auto;gap:2px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1 1 0%}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;font-size:13px;color:#c4d2cd;text-decoration:none;padding:7px 11px;border-radius:999px;transition:background .15s,color .15s}
+.nav a:hover,.nav a:focus-visible,.nav a.active,.nav a[aria-current]{background:rgba(84,227,153,.12);color:var(--mint-light)}
+@media(max-width:860px){.top-in{--g:16px}.nav{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav a{transition:none}}
+
+main{max-width:var(--col);margin:0 auto;padding:calc(64px + 56px + env(safe-area-inset-top,0px)) 16px 80px}
+.eyebrow{font:600 10.5px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 6px}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.025em;font-weight:500;margin:0 0 12px}
+.lede{color:var(--muted);font-size:16px;margin:0 0 28px;max-width:620px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:26px;font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.stat span{font:500 12px var(--label);color:var(--muted)}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:28px}}
+
+section{padding:48px 0 8px;border-top:1px solid var(--line);margin-top:48px}
+.head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+h2{font-size:24px;line-height:1.25;letter-spacing:-.02em;font-weight:500;margin:0}
+.sub{color:var(--muted);margin:0 0 20px}
+h3{font-size:16px;font-weight:500;margin:28px 0 8px}
+.badge{font:700 9.5px var(--label);letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--mint-wash);color:var(--mint-dark)}
+.badge.del{background:var(--rose-wash);color:var(--rose)}
+.badge.chg{background:var(--amber-wash);color:var(--amber-dark)}
+
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{position:relative;padding:10px 0 10px 20px;border-bottom:1px solid var(--line)}
+ul.list li:last-child{border-bottom:0}
+ul.list li::before{content:"";position:absolute;left:2px;top:19px;width:7px;height:7px;border-radius:50%;background:var(--mint)}
+ul.list b{font-weight:600}
+
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font:600 10.5px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);background:var(--sunken)}
+.tbl a{font-weight:500;color:var(--mint-dark)}
+.tbl td:first-child{width:38%}
+.tbl.three td:first-child{width:31%}.tbl.three td:nth-child(2){width:20%}
+@media(min-width:601px){.tbl.three code{overflow-wrap:normal;white-space:nowrap}}
+.tbl code{font-size:.8em}
+.tbl .files code{display:inline-block;margin:0 4px 4px 0}
+.wrap{overflow-x:auto;border-radius:12px}
+
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.count{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.count b{font-size:22px;font-weight:500}
+.count p{margin:4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.55}
+@media(max-width:600px){.counts{grid-template-columns:1fr}}
+
+/* before / after */
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--muted);font-size:13.5px;line-height:1.6;margin:0 0 8px}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.jump a{font:600 12px var(--label);text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--ink)}
+.jump a:hover{border-color:var(--mint-dark);color:var(--mint-dark)}
+.wide{width:min(1180px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}
+.pair{margin:44px 0 0;scroll-margin-top:88px}
+.pair-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:var(--col);margin:0 auto 14px}
+.pair-head h3{margin:0;font-size:20px;letter-spacing:-.015em}
+.pair-head p{margin:0;color:var(--muted);font-size:13.5px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,2vw,20px);align-items:start}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.shot-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--sunken)}
+.shot-bar .badge{flex:none}
+.shot-bar a{font:600 12px var(--label);color:var(--mint-dark);text-decoration:none;white-space:nowrap}
+.shot-bar a{display:inline-flex;align-items:center;gap:5px}
+.shot-bar a:hover{text-decoration:underline}
+.shot-bar .arr{flex:none;transition:transform .15s}
+.shot-bar a:hover .arr{transform:translateX(2px)}
+@media(prefers-reduced-motion:reduce){.shot-bar .arr{transition:none}}
+.shot img{display:block;width:100%;height:auto}
+.empty{display:grid;place-items:center;text-align:center;min-height:420px;padding:32px 20px;color:var(--muted);font-size:14px;background:repeating-linear-gradient(135deg,var(--card) 0 14px,var(--paper) 14px 28px)}
+.empty b{display:block;color:var(--ink);font-size:16px;font-weight:500;margin-bottom:4px}
+@media(max-width:600px){.shot-bar{padding:8px 10px}.shot-bar a{font-size:11px}.pair-head h3{font-size:18px}}
+
+footer{max-width:var(--col);margin:0 auto;padding:24px 16px 48px;color:var(--faint);font-size:13px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#top">FlyRank</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#deleted">Deleted</a>
+    <a href="#added">Added</a>
+    <a href="#changed">Changed</a>
+    <a href="#templates">Templates</a>
+    <a href="#before-after">Before &amp; after</a>
+  </nav>
+</div></header>
+
+<main id="top">
+  <p class="eyebrow">Solawave theme · Change report</p>
+  <h1>Solawave theme changes</h1>
+  <p class="lede">Every file we removed, added and changed in the theme for the new article, blog, resources and author pages, what each template is set to, and full-page before/after screenshots of each page.</p>
+
+  <div class="stats">
+    <div class="stat"><b>11</b><span>Files deleted</span></div>
+    <div class="stat"><b>8</b><span>Files added</span></div>
+    <div class="stat"><b>7</b><span>Files changed</span></div>
+    <div class="stat"><b>5</b><span>Pages compared</span></div>
+  </div>
+
+  <section>
+    <p class="eyebrow">Summary</p>
+    <div class="head"><h2>What changed at a glance</h2></div>
+    <p class="sub">The old FlyRank content sections are gone. Every content page now runs on one shared set of styles, cards and sections.</p>
+    <div class="counts">
+      <div class="count"><b>11</b> deleted<p>The old FlyRank article, blog and author sections, their templates, and the snippet and scripts only they used.</p></div>
+      <div class="count"><b>8</b> added<p>Shared content styles, one post card and one author card, plus the Resources, Authors index and Author page sections and templates.</p></div>
+      <div class="count"><b>7</b> changed<p>Article and blog sections rewritten, templates pointed to the new sections, duplicate structured data removed.</p></div>
+    </div>
+  </section>
+
+  <section id="deleted">
+    <p class="eyebrow">01 / Deleted</p>
+    <div class="head"><h2>Deleted files</h2><span class="badge del">11 files</span></div>
+    <p class="sub">Replaced by the new sections, so nothing in the theme uses them any more.</p>
+    <div class="wrap"><table class="tbl">
+      <thead><tr><th>File</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td class="files"><code>sections/fr-article.liquid</code><code>sections/fr-main-article.liquid</code><code>sections/fr-blog.liquid</code><code>sections/fr-author.liquid</code><code>sections/fr-author-index.liquid</code></td><td>Old FlyRank article, blog and author sections, replaced by the new sections below</td></tr>
+        <tr><td class="files"><code>templates/article.fr-article.json</code><code>templates/blog.fr-blog.json</code><code>templates/page.author-index.json</code></td><td>Templates for those old sections</td></tr>
+        <tr><td class="files"><code>snippets/article-upsells.liquid</code><code>assets/article-toc.js</code><code>assets/blog.js</code></td><td>Used only by the old sections</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="added">
+    <p class="eyebrow">02 / Added</p>
+    <div class="head"><h2>Added files</h2><span class="badge">8 files</span></div>
+    <p class="sub">One set of building blocks shared by every content page.</p>
+    <div class="wrap"><table class="tbl">
+      <thead><tr><th>File</th><th>What it is</th></tr></thead>
+      <tbody>
+        <tr><td><code>assets/content-style.css</code></td><td>Shared styles and tokens for all content pages</td></tr>
+        <tr><td><code>snippets/content-post-card.liquid</code></td><td>Post card (blog, resources, related posts, author pages)</td></tr>
+        <tr><td><code>snippets/content-author-card.liquid</code></td><td>Author card (authors index, article author box, author page)</td></tr>
+        <tr><td><code>sections/author-index.liquid</code></td><td>Authors index page</td></tr>
+        <tr><td><code>sections/author-profile.liquid</code></td><td>Author page</td></tr>
+        <tr><td><code>sections/resources.liquid</code></td><td>Resources page: every blog in one place, with tabs</td></tr>
+        <tr><td><code>templates/page.authors.json</code></td><td>Authors index template</td></tr>
+        <tr><td><code>templates/page.resources.json</code></td><td>Resources template</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="changed">
+    <p class="eyebrow">03 / Changed</p>
+    <div class="head"><h2>Changed files</h2><span class="badge chg">7 files</span></div>
+    <p class="sub">Two sections rebuilt, three templates repointed, two small clean-ups.</p>
+    <div class="wrap"><table class="tbl">
+      <thead><tr><th>File</th><th>Change</th></tr></thead>
+      <tbody>
+        <tr><td><code>sections/main-article.liquid</code></td><td><b>Rewritten.</b> New article page: hero with author and published/updated dates, table of contents, share, collection promo, author box, related posts, structured data.</td></tr>
+        <tr><td><code>sections/main-blog.liquid</code></td><td><b>Rewritten.</b> New blog page: search, featured post, post cards, pagination, structured data.</td></tr>
+        <tr><td class="files"><code>templates/article.json</code><code>templates/blog.json</code><code>templates/metaobject/authors.json</code></td><td>Now use the new sections</td></tr>
+        <tr><td><code>snippets/structured-data.liquid</code></td><td>Blog-page Blog and BreadcrumbList removed; the blog section prints them now (otherwise they would print twice). Header comment updated.</td></tr>
+        <tr><td><code>snippets/preloads.liquid</code></td><td>Comment only</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="templates">
+    <p class="eyebrow">04 / Templates</p>
+    <div class="head"><h2>What the templates set, and why</h2></div>
+    <p class="sub">Each template points at one section and sets its labels and options.</p>
+    <div class="wrap"><table class="tbl three">
+      <thead><tr><th>Template</th><th>Section</th><th>Settings</th></tr></thead>
+      <tbody>
+        <tr><td><code>article.json</code></td><td><code>main-article</code></td><td>Image beside the text; table of contents "On this page"; share links on ("Share"); related posts "Related posts" / "View all posts". Date labels use their defaults, "Published at" and "Updated at".</td></tr>
+        <tr><td><code>blog.json</code></td><td><code>main-blog</code></td><td>Search ("Search articles"), 9 posts per page, heading "All posts", featured post with a "Featured" badge and "Read article", excerpt and author shown, Previous/Next.</td></tr>
+        <tr><td><code>page.resources.json</code></td><td><code>resources</code></td><td>Same as the blog, plus tabs from the resources menu (one per blog, first tab "All"), so every article can be browsed in one place.</td></tr>
+        <tr><td><code>page.authors.json</code></td><td><code>author-index</code></td><td>"All authors" (every Authors entry), plus "Latest posts" from Skincare Devices, the largest blog, with "View all posts".</td></tr>
+        <tr><td><code>metaobject/authors.json</code></td><td><code>author-profile</code></td><td>Breadcrumb and "View all authors" go to the Authors page; latest posts come from the blogs in the resources menu; "Other authors" below.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="before-after">
+    <p class="eyebrow">05 / Before &amp; after</p>
+    <div class="head"><h2>Before and after, page by page</h2></div>
+    <p class="sub">Full-page desktop screenshots. Left: the live store today. Right: the same page on the dev theme.</p>
+    <p class="note">Captured 1 December 2026 on desktop. Before = live theme “Solawave v2 — BFCM 2026”. After = preview theme “solawave-main-copy/flyrank-dev”. The announcement bar rotates, so its message can differ between shots.</p>
+    <div class="jump">
+      <a href="#ba-article">Article</a><a href="#ba-blog">Blog</a><a href="#ba-resources">Resources</a><a href="#ba-authors">Authors index</a><a href="#ba-author">Author page</a>
+    </div>
+    <div id="pairs"></div>
+  </section>
+</main>
+
+<footer>FlyRank · Solawave theme change report · December 2026</footer>
+
+<script>
+{
+const P='https://viviwand.myshopify.com', T='preview_theme_id=190081269928';
+const pages=[
+  {id:'ba-article',name:'Article',note:'How to Choose the Best Red Light Therapy Wand',img:'article',
+   live:'https://www.solawave.co/blogs/skincare-devices/how-to-choose-the-best-red-light-therapy-wand',
+   prev:P+'/blogs/skincare-devices/how-to-choose-the-best-red-light-therapy-wand?'+T},
+  {id:'ba-blog',name:'Blog',note:'Skincare Devices',img:'blog',
+   live:'https://www.solawave.co/blogs/skincare-devices',prev:P+'/blogs/skincare-devices?'+T},
+  {id:'ba-resources',name:'Resources',note:'New page',img:'resources',none:true,
+   prev:P+'/pages/resources?view=resources&'+T},
+  {id:'ba-authors',name:'Authors index',note:'/pages/authors',img:'authors',
+   live:'https://www.solawave.co/pages/authors',prev:P+'/pages/authors?view=authors&'+T},
+  {id:'ba-author',name:'Author page',note:'Dr. Daniel Gould, MD, PhD',img:'author-profile',
+   live:'https://www.solawave.co/pages/authors/dr-daniel-gould-md-ph-d',prev:P+'/pages/authors/dr-daniel-gould-md-ph-d?'+T}
+];
+const arrow='<svg class="arr" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const shot=(kind,p)=>{
+  const before=kind==='before', file='images/'+kind+'-'+p.img+'.jpg', url=before?p.live:p.prev;
+  const bar='<div class="shot-bar"><span class="badge'+(before?' chg':'')+'">'+(before?'Before · live':'After · dev theme')+'</span>'+
+    (url?'<a href="'+url+'" target="_blank" rel="noopener">Open page '+arrow+'</a>':'')+'</div>';
+  if(before&&p.none) return '<div class="shot">'+bar+'<div class="empty"><div><b>No Resources page on the live store</b>The live theme has no Resources template. This page is new.</div></div></div>';
+  return '<div class="shot">'+bar+'<img src="'+file+'" alt="'+(before?'Before':'After')+': full-page screenshot of the '+p.name.toLowerCase()+'" loading="lazy" width="963"></div>';
+};
+document.getElementById('pairs').innerHTML=pages.map(p=>
+  '<div class="pair" id="'+p.id+'"><div class="pair-head"><h3>'+p.name+'</h3><p>'+p.note+'</p></div>'+
+  '<div class="wide"><div class="cols">'+shot('before',p)+shot('after',p)+'</div></div></div>').join('');
+
+const links=[...document.querySelectorAll('.nav a')], secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const setActive=cur=>links.forEach((a,i)=>{const on=i===cur;a.classList.toggle('active',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+let lock=0;
+const spy=()=>{if(Date.now()<lock)return;let cur=null;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<120)cur=i});setActive(cur)};
+links.forEach((a,i)=>a.addEventListener('click',()=>{setActive(i);lock=Date.now()+900}));
+const fromHash=()=>{const i=links.findIndex(a=>a.getAttribute('href')===location.hash);if(i>-1){setActive(i);lock=Date.now()+900}};
+addEventListener('hashchange',fromHash);
+document.addEventListener('scroll',spy,{passive:true,capture:true});addEventListener('resize',spy);
+spy();fromHash();
+}
+</script>
+</body>
+</html>
