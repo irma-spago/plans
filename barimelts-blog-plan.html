@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barimelts Blog Fixes</title>
+<meta name="claude:search" content="A FlyRank proposal page listing Barimelts blog template issues and the fixes planned for them. It covers a new Resources page, a new blog page template, a new article page template and author profile pages, each with what was found and what will be built. Styled as a clean single-column report with a dark green header, numbered sections and a list of decisions at the end.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono&display=swap">
+<style>
+/* VOICE: calm agency proposal, plain and direct
+   IDEA: the FlyRank client plan format, matched to the Solawave report
+   PICTURE: dark hero panel, then issue/fix lists per section
+   COLOUR and TYPE: FlyRank deep green, mint accent, Geist
+   LAYOUT: one 760px column under a fixed header */
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#f6f9f8;color:#051f21;font:15px/1.7 Geist,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+code{font:12.6px/1.7 "JetBrains Mono",ui-monospace,monospace;color:#3a4f50;background:#edf2f0;border:.8px solid #dfe6e4;padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+.top{position:fixed;top:0;left:0;right:0;z-index:5;background:#051f21;color:#fff}
+.top-in{max-width:792px;margin:0 auto;padding:0 16px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:20px;font-weight:700;letter-spacing:-.8px;text-decoration:none}
+.nav{display:flex;gap:2px;overflow-x:auto}
+.nav a{flex:none;color:#c4d2cd;text-decoration:none;font-size:13px;padding:7px 11px;border-radius:999px;transition:background .2s,color .2s}
+.nav a:hover,.nav a.active{background:rgba(84,227,153,.12);color:#54e399}
+.wrap{max-width:792px;margin:64px auto 0;padding:40px 16px 64px}
+.hero{background:radial-gradient(at 90% 0%,rgba(84,227,153,.14),transparent 60%),#051f21;color:#fff;border-radius:20px;padding:36px 40px}
+.hero h1{margin:0;font-size:40px;line-height:1.1;font-weight:600;letter-spacing:-1.4px;text-wrap:balance}
+.hero h1 span{color:#54e399}
+.hero p{margin:12px 0 0;color:#b8cdc4;max-width:680px}
+section{padding:44px 0;border-bottom:.8px solid #dfe6e4}
+section:last-of-type{border-bottom:0}
+.eyebrow{margin:0 0 6px;font-size:10px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#7b8d8c}
+h2{margin:0;font-size:30px;line-height:1.2;font-weight:500;letter-spacing:-.6px}
+.owner{display:inline-block;vertical-align:middle;margin-left:8px;font-size:9.5px;line-height:1.2;font-weight:600;letter-spacing:1.14px;text-transform:uppercase;padding:3px 9px;border-radius:999px;color:#1a7a4a;background:rgba(84,227,153,.12)}
+.owner.you{color:#8c4900;background:rgba(245,166,35,.12)}
+.sub{margin:6px 0 0;font-size:14px;color:#56696a}
+h3{margin:32px 0 6px;font-size:17px;font-weight:500;letter-spacing:-.17px}
+section p{margin:0;color:#2c4243}
+section p+p{margin-top:12px}
+ul{list-style:none;margin:12px 0 0;padding:0}
+ul li{position:relative;padding:11px 0 11px 22px;color:#3a4f50;border-bottom:.8px solid #dfe6e4}
+ul li:last-child{border-bottom:0}
+ul li::before{content:"";position:absolute;left:2px;top:20px;width:7px;height:7px;border-radius:50%;background:#54e399}
+b{font-weight:600;color:#051f21}
+ol{list-style:none;margin:12px 0 0;padding:0;counter-reset:s}
+ol li{counter-increment:s;display:flex;gap:16px;align-items:flex-start;padding:12px 0;color:#3a4f50;border-bottom:.8px solid #dfe6e4}
+ol li:last-child{border-bottom:0}
+ol li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:#051f21;color:#7eefc1;font-size:12px;font-weight:600;display:grid;place-items:center}
+footer{border-top:.8px solid #dfe6e4;padding-top:20px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#7b8d8c}
+@media(max-width:700px){.top-in{flex-wrap:wrap;padding-block:8px}.nav{width:100%}.wrap{margin-top:104px;padding-top:24px}.hero{padding:28px 24px}.hero h1{font-size:30px}h2{font-size:25px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="top-in">
+  <a class="brand" href="#">FlyRank</a>
+  <nav class="nav">
+    <a href="#resources">Resources page</a>
+    <a href="#blog">Blog template</a>
+    <a href="#article">Article template</a>
+    <a href="#authors">Authors</a>
+    <a href="#next">Next steps</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+
+<div class="hero">
+  <h1>Barimelts blog issues &amp; <span>proposed fixes</span></h1>
+  <p>A Resources page, new blog and article templates, and author profile pages for barimelts.com that FlyRank can take care of.</p>
+</div>
+
+<section id="resources">
+  <p class="eyebrow">01 / Resources page</p>
+  <h2>Link every blog from one Resources page<span class="owner">Our team</span></h2>
+  <p class="sub">Give every live blog a crawlable path from the main navigation</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>One blog in the main nav.</b> The main navigation links only to <code>/blogs/our-blog</code>.</li>
+    <li><b>More than one blog is live.</b> Articles are published in <code>/blogs/our-blog</code> (129 articles) and <code>/blogs/bariatric-buzz</code> (12 articles), and new content will be published in multiple new blogs.</li>
+    <li><b>Orphaned content.</b> The other blogs are not linked anywhere on the website, so their articles have no internal path for users, search engines or AI engines to find them.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>New Resources page.</b> Create <code>/pages/resources</code> with its own template.</li>
+    <li><b>Resources navigation bar.</b> The page opens with a navigation bar that links to every live blog, with each blog's latest posts below it. New blogs are added to the bar when they launch.</li>
+    <li><b>Main navigation link.</b> Link the Resources page in the main navigation, so every blog is one click from any page.</li>
+    <li><b>Impact.</b> Search engines, AI engines and users discover the content more easily, which has a positive impact on traffic, performance and user experience.</li>
+  </ul>
+</section>
+
+<section id="blog">
+  <p class="eyebrow">02 / Blog page template</p>
+  <h2>New blog page template<span class="owner">Our team</span></h2>
+  <p class="sub">One template for every blog index, starting with <code>/blogs/our-blog</code></p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>No structured data.</b> No JSON-LD or microdata at all: no <code>Blog</code> or <code>CollectionPage</code> schema and no list of the posts.</li>
+    <li><b>No breadcrumbs.</b> No visible breadcrumb trail and no <code>BreadcrumbList</code> schema.</li>
+    <li><b>No intro copy.</b> The H1 "Barimelts Blog" is followed directly by the first article card.</li>
+    <li><b>Skipped heading level.</b> The H1 goes straight to the H3 card titles, with no H2 in between.</li>
+    <li><b>Sitewide search only.</b> The search bar is the header search, which returns products and pages, not just blog content.</li>
+    <li><b>No featured post.</b> The newest post is shown as an ordinary grid card.</li>
+    <li><b>Cards missing details.</b> None of the cards shows a publish date or an author.</li>
+    <li><b>Image file names and loading.</b> Most card images have long auto-generated file names, and the first card's image is lazy-loaded even though it is above the fold.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <p>We'll build a new blog page template that all blogs use. It includes:</p>
+  <ul>
+    <li><b>Blog schema.</b> JSON-LD <code>Blog</code> / <code>CollectionPage</code> with an <code>ItemList</code> of the posts on the page.</li>
+    <li><b>Breadcrumbs.</b> A visible trail (Home › Resources › Blog) with matching <code>BreadcrumbList</code> schema.</li>
+    <li><b>Proper heading hierarchy.</b> H1 for the blog title, H2 for page sections such as "Featured" and "Latest articles", and H3 for card titles.</li>
+    <li><b>Optimized H1.</b> A keyword-focused blog title, set per blog.</li>
+    <li><b>Intro copy.</b> An editable intro block below the H1 that says what the blog covers.</li>
+    <li><b>Blog-only search.</b> A search bar that returns articles from that blog only, not products or pages.</li>
+    <li><b>Featured post card.</b> A larger lead card for the newest or a chosen post, with its image loaded right away.</li>
+    <li><b>Post cards with date and author.</b> Every card shows the publish date and the author name, linked to the author profile page.</li>
+    <li><b>Images with proper file names.</b> Descriptive file names for card images, explicit width and height, and lazy loading only below the fold.</li>
+    <li><b>Optimized pagination.</b> Crawlable page links, a self-referencing canonical and the page number in the title on every page, with no "load more" or infinite scroll.</li>
+  </ul>
+</section>
+
+<section id="article">
+  <p class="eyebrow">03 / Article page template</p>
+  <h2>New article page template<span class="owner">Our team</span></h2>
+  <p class="sub">Template fixes that apply to all 141 articles at once</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>Incomplete schema.</b> No article has JSON-LD. The template's <code>BlogPosting</code> microdata has no usable <code>image</code>, no <code>dateModified</code> and no <code>publisher</code>, and <code>author</code> has no <code>url</code>.</li>
+    <li><b>Breadcrumbs without schema.</b> The visible trail links back to the blog, but there is no <code>BreadcrumbList</code> schema.</li>
+    <li><b>No intro under the H1.</b> The template has no summary or excerpt below the title.</li>
+    <li><b>No updated date.</b> The published date is shown, but no article shows an updated date or has <code>dateModified</code>.</li>
+    <li><b>No author link.</b> No byline links to an author page.</li>
+    <li><b>No table of contents.</b> No article has one, including the 6 long-form articles over 1,500 words.</li>
+    <li><b>No product promo.</b> 87 of 141 articles rely only on the "Stay In the Loop!" signup block and never point readers to a product or collection.</li>
+    <li><b>Featured image output.</b> 13 featured images are missing width/height, and <code>og:image</code> uses <code>http://</code> instead of <code>https://</code> on all 141 articles.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <p>We'll build a new article page template. It includes:</p>
+  <ul>
+    <li><b>Breadcrumbs.</b> A visible trail (Home › Resources › Blog › Article) with matching <code>BreadcrumbList</code> schema.</li>
+    <li><b>Proper schema.</b> JSON-LD <code>BlogPosting</code> with <code>headline</code>, <code>image</code>, <code>datePublished</code>, <code>dateModified</code>, <code>author</code> (a <code>Person</code> with a link to the author page) and <code>publisher</code>, replacing the old microdata.</li>
+    <li><b>Short intro below the H1.</b> A one- or two-sentence summary shown right under the title.</li>
+    <li><b>Published and updated dates.</b> Both visible on the page and both in the schema.</li>
+    <li><b>Author byline.</b> Author name, photo and role under the H1, linked to the author profile page, with a short author box at the end of the article.</li>
+    <li><b>Automatic table of contents.</b> Built from the article's H2s, with jump links, so it updates whenever the content changes.</li>
+    <li><b>Promo block.</b> Links to the collection most relevant to the article and shows a product carousel from it.</li>
+    <li><b>Featured image and social.</b> Width and height output for every featured image, and <code>og:image</code> served over <code>https://</code>.</li>
+  </ul>
+</section>
+
+<section id="authors">
+  <p class="eyebrow">04 / Authors</p>
+  <h2>Author profile pages<span class="owner you">Assets needed</span></h2>
+  <p class="sub">Delivered by the Barimelts team, built by FlyRank</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>No author pages.</b> Authors are not presented anywhere on the website, and no byline links to an author page.</li>
+    <li><b>Brand accounts as authors.</b> 58 articles carry a brand or default account name instead of a person, including "Shopify Barimelts" (11), "BariMelts Vitamins" (16), "barimelts" (11) and "BariMelts Bariatric Vitamins" (11). For health content, this looks unreliable.</li>
+    <li><b>One author, two names.</b> "Kim Hembree" (11) and "Kimberly Hembree" (8) appear as separate authors.</li>
+    <li><b>Lower credibility.</b> Without a named, credible author, the content loses credibility and authority, which matters most for health topics.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>Author profile page template.</b> Each author gets a page with their name, role, short biography, image and social links (if available), plus a list of their articles.</li>
+    <li><b>Linked from every post.</b> Author names on blog page cards and article bylines link to the profile page.</li>
+    <li><b>Author schema.</b> Each profile page carries <code>Person</code> schema that the article schema points to.</li>
+    <li><b>Clean author names.</b> One name per person, and real authors in place of brand accounts.</li>
+    <li><b>Impact.</b> Named authors improve user trust and can improve organic performance.</li>
+  </ul>
+
+  <h3>What we need from you</h3>
+  <p>For each author: name, role, a short biography, a photo and social links (if possible).</p>
+</section>
+
+<section id="next">
+  <p class="eyebrow">05 / Next steps</p>
+  <h2>Decisions needed from your team</h2>
+  <p class="sub">What we need to move each topic forward</p>
+  <ol>
+    <li><p><b>Approve the Resources page</b> at <code>/pages/resources</code> and its link in the main navigation.</p></li>
+    <li><p><b>Approve the new blog page template</b>, including the intro copy and H1 for each blog.</p></li>
+    <li><p><b>Approve the new article page template</b>, and confirm which collection each article's promo block should use, or let us match them by topic.</p></li>
+    <li><p><b>Send the author profiles:</b> name, role, biography, photo and social links for each author.</p></li>
+  </ol>
+
+  <h3>After you approve</h3>
+  <p>The FlyRank team creates the Resources page, underlying structure, and the new templates, sends you preview links to review, and pushes everything live when you give the go-ahead.</p>
+</section>
+
+<footer><span>FlyRank · Barimelts blog proposal</span><span>December 2026</span></footer>
+</main>
+
+<script>
+{
+  const links=[...document.querySelectorAll('.nav a')];
+  const spy=new IntersectionObserver(es=>{
+    for(const e of es){if(e.isIntersecting){links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id))}}
+  },{rootMargin:'-40% 0px -55% 0px'});
+  links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)spy.observe(s)});
+}
+</script>
+</body>
+</html>
