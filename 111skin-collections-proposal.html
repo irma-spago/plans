@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>111SKIN: Why collections come first</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--mint:#54e399;--mint-light:#7eefc1;--mint-dark:#1a7a4a;--mint-wash:#e3f7ec;--amber:#e8a13a;--amber-wash:#fbf0dd;--amber-dark:#8a5a12;--ink:#051f21;--paper:#f6f9f8;--card:#fff;--sunken:#edf2f0;--line:#dfe6e4;--muted:#56696a;--faint:#7b8d8c;
+--sans:Geist,"Helvetica Neue",Arial,sans-serif;--label:Manrope,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,monospace;--col:760px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.7 var(--sans)}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--mint-dark);outline-offset:3px;border-radius:4px}
+code{font-family:var(--mono);font-size:.84em;background:var(--sunken);border:1px solid var(--line);border-radius:5px;padding:1px 6px;overflow-wrap:anywhere}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ink)}
+.top{position:fixed;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px);z-index:20;background:var(--ink);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.top-in{max-width:calc(var(--col) + 32px);margin:auto;height:64px;display:flex;align-items:center;gap:var(--g,32px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{font-weight:700;font-size:20px;letter-spacing:-.04em;text-decoration:none;flex:0 0 auto}
+.nav{display:flex;justify-content:flex-end;margin-left:auto;gap:2px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1 1 0%}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:0 0 auto;font-size:13px;color:#c4d2cd;text-decoration:none;padding:7px 11px;border-radius:999px;transition:background .15s,color .15s}
+.nav a:hover,.nav a.active{background:rgba(84,227,153,.12);color:var(--mint-light)}
+@media(max-width:860px){.top-in{--g:16px}.nav{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav a{transition:none}}
+
+main{max-width:var(--col);margin:0 auto;padding:calc(64px + 56px + env(safe-area-inset-top,0px)) 16px 80px}
+.eyebrow{font:600 10.5px var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin:0 0 6px}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.025em;font-weight:500;margin:0 0 12px}
+.lede{color:var(--muted);font-size:16px;margin:0 0 28px;max-width:620px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat b{display:block;font-size:26px;font-weight:500;letter-spacing:-.02em;line-height:1.1}
+.stat span{font:500 12px var(--label);color:var(--muted)}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:28px}}
+
+section{padding:48px 0 8px;border-top:1px solid var(--line);margin-top:48px}
+.head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+h2{font-size:24px;line-height:1.25;letter-spacing:-.02em;font-weight:500;margin:0}
+.sub{color:var(--muted);margin:0 0 20px}
+h3{font-size:16px;font-weight:500;margin:28px 0 8px}
+.badge{font:700 9.5px var(--label);letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--mint-wash);color:var(--mint-dark)}
+.badge.next{background:var(--amber-wash);color:var(--amber-dark)}
+
+ul.list{list-style:none;padding:0;margin:0}
+ul.list li{position:relative;padding:10px 0 10px 20px;border-bottom:1px solid var(--line)}
+ul.list li:last-child{border-bottom:0}
+ul.list li::before{content:"";position:absolute;left:2px;top:19px;width:7px;height:7px;border-radius:50%;background:var(--mint)}
+ul.list.todo li::before{background:var(--amber)}
+ul.list b{font-weight:600}
+
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl th{font:600 10.5px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);background:var(--sunken)}
+.tbl a{font-weight:500;color:var(--mint-dark)}
+.wrap{overflow-x:auto;border-radius:12px}
+
+.counts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.count{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.count b{font-size:22px;font-weight:500}
+.count p{margin:4px 0 0;color:var(--muted);font-size:13.5px;line-height:1.55}
+@media(max-width:600px){.counts{grid-template-columns:1fr}}
+
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:12px 0 12px 40px;border-bottom:1px solid var(--line)}
+ol.steps li:last-child{border-bottom:0}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:12px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font:600 12px/24px var(--label);text-align:center}
+ol.steps .who{display:inline-block;font:700 9.5px var(--label);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-left:6px}
+
+footer{max-width:var(--col);margin:0 auto;padding:24px 16px 48px;color:var(--faint);font-size:13px;border-top:1px solid var(--line)}
+
+.note{background:var(--amber-wash);border:1px solid #f0dcb6;border-radius:12px;padding:12px 16px;color:var(--amber-dark);font-size:13.5px;line-height:1.6;margin:16px 0 0}
+.tbl td.n,.tbl th.n{text-align:right;white-space:nowrap}
+.tbl tr.hl td{background:var(--mint-wash);font-weight:600}
+.tbl td small{color:var(--faint)}
+.tags code{margin:0 4px 4px 0;display:inline-block}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in"><a class="brand" href="#top">FlyRank</a>
+<nav class="nav" aria-label="Sections"><a href="#data">Your data</a><a href="#why">Why collections</a><a href="#cleanup">Cleanup</a><a href="#copy">Copy</a><a href="#technical">Technical</a><a href="#next">Next steps</a></nav>
+</div></header>
+
+<main id="top">
+<p class="eyebrow">111SKIN collections · Strategy</p>
+<h1>Why we optimize collections before product pages</h1>
+<p class="lede">Collection pages are where shoppers compare products and where search engines and AI assistants look for category answers. On 111SKIN they already convert well, but people almost never find them through non-brand search. Here's the data, the reasoning, and the three-phase plan.</p>
+
+<div class="stats">
+<div class="stat"><b>2.7%</b><span>Collection landings that bought</span></div>
+<div class="stat"><b>0.8%</b><span>Store average</span></div>
+<div class="stat"><b>54</b><span>Non-brand clicks to collections</span></div>
+<div class="stat"><b>153</b><span>Collections in Shopify</span></div>
+</div>
+
+<section id="data">
+<p class="eyebrow">01 / Your data</p>
+<div class="head"><h2>Collections sell, but search barely sends people to them</h2></div>
+<p class="sub">Shopify landing-page funnel, 23 Oct – 17 Dec 2026, and Google Search Console, 9 Nov – 15 Dec 2026</p>
+
+<div class="counts">
+<div class="count"><b>3.5×</b> the store rate<p>Visits that started on one of 12 main collections completed checkout at 2.7%, against 0.8% for the store overall.</p></div>
+<div class="count"><b>2%</b> of visits, <b>8%</b> of purchases<p>Those collections started 8,234 of 371,156 sessions but 226 of 2,894 completed checkouts.</p></div>
+<div class="count"><b>2%</b> non-brand<p>Only 54 of 2,545 Google clicks to collections came from searches that don't name 111SKIN.</p></div>
+</div>
+
+<h3>Purchase funnel by landing page</h3>
+<div class="wrap"><table class="tbl">
+<thead><tr><th>Landing page</th><th class="n">Sessions</th><th class="n">Added to cart</th><th class="n">Bought</th></tr></thead>
+<tbody>
+<tr><td>Masks</td><td class="n">2,710</td><td class="n">8.6%</td><td class="n">2.8%</td></tr>
+<tr><td>Black Friday</td><td class="n">1,463</td><td class="n">19.5%</td><td class="n">4.3%</td></tr>
+<tr><td>Bestsellers</td><td class="n">1,003</td><td class="n">6.2%</td><td class="n">1.9%</td></tr>
+<tr><td>Gift Sets</td><td class="n">756</td><td class="n">8.6%</td><td class="n">3.0%</td></tr>
+<tr><td>111SKIN Favourites</td><td class="n">595</td><td class="n">6.1%</td><td class="n">2.2%</td></tr>
+<tr><td>Black Diamond</td><td class="n">524</td><td class="n">6.7%</td><td class="n">1.7%</td></tr>
+<tr><td>All Products</td><td class="n">300</td><td class="n">8.0%</td><td class="n">3.0%</td></tr>
+<tr><td>Eyes</td><td class="n">244</td><td class="n">9.0%</td><td class="n">2.5%</td></tr>
+<tr><td>Supplements</td><td class="n">240</td><td class="n">13.3%</td><td class="n">0.0%</td></tr>
+<tr><td>Serums &amp; Boosters</td><td class="n">237</td><td class="n">3.4%</td><td class="n">2.1%</td></tr>
+<tr><td>Advent Calendar</td><td class="n">93</td><td class="n">0.0%</td><td class="n">0.0%</td></tr>
+<tr><td>Moisturisers</td><td class="n">69</td><td class="n">7.2%</td><td class="n">2.9%</td></tr>
+<tr class="hl"><td>12 collections combined</td><td class="n">8,234</td><td class="n">9.8%</td><td class="n">2.7%</td></tr>
+<tr class="hl"><td>Same, without Black Friday</td><td class="n">6,771</td><td class="n">7.7%</td><td class="n">2.4%</td></tr>
+<tr><td>6 top product pages <small>(by Google clicks)</small></td><td class="n">15,317</td><td class="n">2.9%</td><td class="n">0.9%</td></tr>
+<tr><td>Whole store</td><td class="n">371,156</td><td class="n">2.8%</td><td class="n">0.8%</td></tr>
+</tbody>
+</table></div>
+<p class="note">Shopify counts only visits that started on the exact UK URL (<code>/collections/masks</code>); <code>/en-us</code> and <code>/en-eu</code> versions are separate, so collection totals are understated. The checkout counts include any product bought in that visit. The traffic mix (paid, email, organic) differs by page, so this shows where buyers start, not a guaranteed lift. Supplements had 17 visits reach checkout but none completed it, which is worth a separate look.</p>
+
+<h3>How Google finds each page type</h3>
+<div class="wrap"><table class="tbl">
+<thead><tr><th>Page type</th><th class="n">Clicks</th><th class="n">Impressions</th><th class="n">Non-brand clicks</th><th class="n">URLs seen</th></tr></thead>
+<tbody>
+<tr><td>Blog</td><td class="n">6,824</td><td class="n">1,823,098</td><td class="n">1,698</td><td class="n">794</td></tr>
+<tr><td>Products</td><td class="n">4,719</td><td class="n">381,831</td><td class="n">485</td><td class="n">446</td></tr>
+<tr><td>Homepage</td><td class="n">4,024</td><td class="n">92,022</td><td class="n">60</td><td class="n">1</td></tr>
+<tr class="hl"><td>Collections</td><td class="n">2,545</td><td class="n">307,732</td><td class="n">54</td><td class="n">355</td></tr>
+<tr><td>Pages</td><td class="n">735</td><td class="n">65,748</td><td class="n">21</td><td class="n">75</td></tr>
+</tbody>
+</table></div>
+<p class="note">Google web search, 9 Nov – 15 Dec 2026, all markets. "Non-brand" excludes searches containing 111SKIN, 11 skin, Dr Yannis or Alexandrides, and Google's anonymized queries. 355 collection URLs showed in Google for 153 collections because filter, tag and market versions are indexed separately.</p>
+
+<h3>Category searches where collections should rank, but don't</h3>
+<div class="wrap"><table class="tbl">
+<thead><tr><th>Search</th><th>Page Google shows</th><th class="n">Impressions</th><th class="n">Clicks</th><th class="n">Position</th></tr></thead>
+<tbody>
+<tr><td>skin mask</td><td>/collections/masks</td><td class="n">1,351</td><td class="n">1</td><td class="n">12.8</td></tr>
+<tr><td>face mask</td><td>/collections/masks</td><td class="n">857</td><td class="n">2</td><td class="n">14.8</td></tr>
+<tr><td>luxury face mask</td><td>/collections/masks</td><td class="n">568</td><td class="n">0</td><td class="n">23.0</td></tr>
+<tr><td>luxury face masks</td><td>/collections/masks</td><td class="n">499</td><td class="n">0</td><td class="n">24.0</td></tr>
+<tr><td>facial mask</td><td>/collections/masks</td><td class="n">291</td><td class="n">1</td><td class="n">29.0</td></tr>
+<tr><td>high end face mask</td><td>/collections/masks</td><td class="n">172</td><td class="n">0</td><td class="n">14.8</td></tr>
+<tr><td>luxury eye patches</td><td>/collections/eyes-lips</td><td class="n">132</td><td class="n">0</td><td class="n">11.1</td></tr>
+<tr><td>eye patch advent calendar</td><td>/collections/advent-calendar</td><td class="n">882</td><td class="n">2</td><td class="n">4.9</td></tr>
+</tbody>
+</table></div>
+<p class="sub" style="margin-top:12px">Google already links Masks with the most valuable category searches, but it ranks on page 2 or 3. Moving these terms onto page 1 is the clearest non-brand win we can see right now, and it comes from collection work, not product work.</p>
+</section>
+
+<section id="why">
+<p class="eyebrow">02 / Why collections</p>
+<div class="head"><h2>Why collections matter more for SEO, GEO and conversion</h2></div>
+<p class="sub">Collection pages target what shoppers search before they know which product they want</p>
+
+<h3>SEO</h3>
+<ul class="list">
+<li><b>They match category searches.</b> "Luxury face mask" and "eye patches" are bigger, broader searches than any single product name. Google answers them with category pages, and products mostly rank for their own names.</li>
+<li><b>One page lifts many products.</b> A collection links to every product in it. A stronger Masks page passes authority to 20 products at once.</li>
+<li><b>Fewer pages, bigger impact.</b> About 35 main collections, compared with 413 products. We can make every important collection strong in weeks, not months.</li>
+<li><b>Duplicates are diluting the signal.</b> Today several collections compete for the same topic (blemishes has six versions). Until we fix this, Google can't tell which page to rank, and copy written for any of them gets split.</li>
+<li><b>Stable URLs.</b> Products change with sets, sizes and discontinued items. Collections stay, so the work keeps paying off.</li>
+<li><b>Product work builds on it.</b> Breadcrumbs, internal links and canonical paths for products all come from collections. Fixing the structure first means product optimizations land on a clean base.</li>
+</ul>
+
+<h3>GEO (AI search and assistants)</h3>
+<ul class="list">
+<li><b>AI answers are category answers.</b> ChatGPT, Gemini, Perplexity and Google AI Overviews answer prompts like "best luxury eye masks" or "skincare for dull skin" with a short list. A collection with a clear intro, comparisons and FAQs is the easiest page for them to quote.</li>
+<li><b>Structured data helps machines read the range.</b> Collection pages currently carry only Organization markup. Adding ItemList, BreadcrumbList and FAQ markup describes the range in a form assistants can read.</li>
+<li><b>Clear topics build entity understanding.</b> One page per concern, ingredient and product type tells search engines and language models what 111SKIN is known for: masks, Black Diamond, NAC Y²™, Cryo.</li>
+<li><b>It's already a sales channel.</b> AI assistants brought £3,866 in net sales (22 orders) between 23 Oct and 17 Dec 2026, on Shopify's last non-direct click attribution.</li>
+</ul>
+
+<h3>Conversion</h3>
+<ul class="list">
+<li><b>Shoppers who land on a collection buy more often.</b> 2.7% of visits starting on main collections completed checkout, against 0.9% for top product pages and 0.8% for the store.</li>
+<li><b>Choice reduces bounce.</b> Someone searching "face mask" who lands on one product leaves if it isn't right. On a collection they can compare, filter and pick.</li>
+<li><b>Bigger baskets.</b> Collections show sets, duos and complementary products side by side. Gift Sets and Masks both had add-to-cart rates of 8.6%.</li>
+</ul>
+</section>
+
+<section id="cleanup">
+<p class="eyebrow">03 / Phase 1</p>
+<div class="head"><h2>Collections cleanup</h2><span class="badge next">Phase 1</span></div>
+<p class="sub">Merge duplicates, noindex promotional pages, keep main collections indexed</p>
+
+<div class="counts">
+<div class="count"><b>153</b> collections<p>Many are seasonal, internal or AM/PM copies of the same concern.</p></div>
+<div class="count"><b>355</b> URLs in Google<p>Filter and tag URLs are indexed separately, e.g. 72 versions of <code>/collections/types</code> and 61 of <code>/collections/self-care</code>.</p></div>
+<div class="count"><b>0</b> noindex tags<p>Internal collections <code>staff-code-collection</code> and <code>code-collection</code> show in Google with no noindex tag (988 and 823 impressions in five weeks).</p></div>
+</div>
+
+<h3>Duplicate groups to merge into one main collection (proposed)</h3>
+<div class="wrap"><table class="tbl">
+<thead><tr><th>Topic</th><th>Collections today</th></tr></thead>
+<tbody>
+<tr><td>Blemishes</td><td class="tags"><code>blemishes</code><code>acne-and-blemishes</code><code>blemish-edit</code><code>clarity</code><code>blemishes-am</code><code>blemishes-pm</code></td></tr>
+<tr><td>Dull skin / radiance</td><td class="tags"><code>dull-skin</code><code>dullness</code><code>dull-skin-am</code><code>dull-skin-pm</code><code>brightening-edit</code><code>radiance</code><code>glow-edit</code></td></tr>
+<tr><td>Wrinkles / fine lines</td><td class="tags"><code>wrinkles</code><code>wrinkles-am</code><code>wrinkles-pm</code><code>fine-lines</code><code>fine-lines-am</code><code>fine-lines-pm</code><code>anti-ageing</code><code>anti-ageing-edit</code></td></tr>
+<tr><td>Under-eye</td><td class="tags"><code>under-eye-circles</code><code>under-eye-circles-1</code><code>under-eye-circles-3</code><code>under-eye-circles-pm</code></td></tr>
+<tr><td>Pores</td><td class="tags"><code>large-pores</code><code>large-pores-1</code><code>large-pores-pm</code><code>minimising-pores</code></td></tr>
+<tr><td>Pigmentation</td><td class="tags"><code>hyperpigmentation</code><code>discolouration</code></td></tr>
+<tr><td>Scarring</td><td class="tags"><code>scarring</code><code>scarring-am</code><code>scarring-pm</code></td></tr>
+<tr><td>Masks</td><td class="tags"><code>masks</code><code>sheet-masks</code><code>liquid-masks</code><code>single-sheet-mask</code><code>masks-boosters</code></td></tr>
+<tr><td>Hydration</td><td class="tags"><code>hydration-edit</code><code>glass-skin</code><code>dry-skin</code></td></tr>
+<tr><td>Sets and gifts</td><td class="tags"><code>gift-sets</code><code>bundles</code><code>skincare-duos</code><code>perfect-pairs</code><code>gifts-under-200</code></td></tr>
+<tr><td>Fashion month</td><td class="tags"><code>fashion-month-essentials</code><code>fashion-month-essentials-1</code></td></tr>
+</tbody>
+</table></div>
+
+<h3>Promotional, seasonal and internal pages to noindex or hide (proposed)</h3>
+<ul class="list">
+<li><b>Internal and discount.</b> <code>staff-sale</code>, <code>staff-code-collection</code>, <code>code-collection</code>, <code>quiz-discount</code>, <code>quiz-discount-3</code>, <code>free-samples</code>, <code>gwp-1</code>, <code>welcome-collection</code>, <code>v1p-loyalty-rewards</code></li>
+<li><b>App and system.</b> <code>easygift-all-products</code>, <code>okendo_all</code>, <code>not-a-product</code>, two <code>spo-filter-…</code> collections, <code>frontpage</code>, <code>coming-soon</code>, <code>wishlist</code></li>
+<li><b>Sale events.</b> <code>black-friday</code>, <code>black-friday-copy</code>, <code>cyber-monday</code>, <code>singles-day-all-products</code>, <code>singles-day-collection</code>, <code>double-up</code>, <code>new-years-edit</code>, <code>summer-savings</code>, <code>boxing-day-2021</code>, <code>boxing-day1</code></li>
+<li><b>Influencer edits.</b> <code>charlottes-nyfw-routine</code>, <code>cocos-fashion-week-essentials</code>, <code>pams-runway-ready-skincare</code>, <code>sapnas-routine</code>, <code>glow-with-sophie</code>, <code>sarah-tannos-makeup-artist-favorites</code>, <code>evas-gift-guide</code></li>
+<li><b>Empty collections.</b> <code>discovery-sets</code>, <code>gifts-under-400</code>, <code>gifts-over-420</code>, <code>duo</code>: 0 products each.</li>
+<li><b>Filter and tag URLs.</b> Keep <code>/collections/types</code>, <code>/collections/vendors</code> and tag-filtered URLs out of the index.</li>
+</ul>
+
+<h3>Main collections to keep indexed and rank</h3>
+<ul class="list">
+<li><b>Product type.</b> Masks, Eyes, Serums &amp; Boosters, Moisturisers, Cleansers, Essences, SPF, Body Care, Supplements, Skincare Tools, Gift Sets</li>
+<li><b>Concern.</b> One page each for blemishes, dull skin, wrinkles, under-eye, pores, pigmentation, redness, scarring, dry skin and sensitive skin</li>
+<li><b>Ingredient and range.</b> Retinol, Vitamin C, Niacinamide, Peptides, Hyaluronic Acid, AHA &amp; BHA, NAC Y²™, Black Diamond, Cryo, Reparative</li>
+<li><b>Shopping hubs.</b> All Products, Bestsellers, New In, plus seasonal pages with real non-brand demand, such as Advent Calendar (2,827 non-brand impressions) on an evergreen URL</li>
+</ul>
+<p class="note">These groupings come from collection names, handles and product counts in Shopify. Before we redirect or noindex anything, 111SKIN confirms which collections are used in emails, ads or campaigns, and we map a 301 redirect for every merged URL.</p>
+</section>
+
+<section id="copy">
+<p class="eyebrow">04 / Phase 2</p>
+<div class="head"><h2>Collections copy audit and optimization</h2><span class="badge next">Phase 2</span></div>
+<p class="sub">Each main collection targets the searches it can win</p>
+<ul class="list">
+<li><b>Keyword mapping.</b> We pull the searches each collection already appears for in Search Console, add category searches it should own, and give every collection one main target with no overlap.</li>
+<li><b>Meta titles.</b> Remove the extra whitespace and "– 111SKIN" added after current titles. For example, Masks shows as "Masks | Revitalize Your Skin with our collection – 111SKIN". Lead with the search term, e.g. "Luxury Face Masks".</li>
+<li><b>Meta descriptions.</b> Fill the empty ones (Anti-Ageing, Discolouration, Oily Skin, Advent Calendar, Cyber Monday and others). Fix broken ones: Masks ends with a stray quote mark and line breaks, and Cleansers has trailing line breaks. Remove expired offers, e.g. the FALLTREAT code on Masks &amp; Boosters.</li>
+<li><b>H1.</b> Use the searched name, e.g. "Eyes" becomes "Eye Masks &amp; Eye Care". Fix the 55+ collection, whose SEO title says "56 Collection".</li>
+<li><b>Intro copy.</b> Two or three sentences at the top that say what the range is, who it's for and what sets it apart, using the target search terms. The current Masks intro is about editors and celebrities and never says "face mask" or "eye mask".</li>
+<li><b>Bottom copy.</b> A longer section under the grid: how to choose, how to use, key ingredients, and links to related collections and guides on the blog.</li>
+<li><b>FAQs.</b> 4–6 real questions per collection, taken from Search Console searches and assistant-style prompts, marked up as FAQ.</li>
+</ul>
+</section>
+
+<section id="technical">
+<p class="eyebrow">05 / Phase 3</p>
+<div class="head"><h2>Collections technical audit and optimization</h2><span class="badge next">Phase 3</span></div>
+<p class="sub">Code-level fixes in the collection template, so every collection benefits at once</p>
+
+<h3>What we already see on live collection pages</h3>
+<ul class="list todo">
+<li><b>Heading order.</b> The header, menu and cart print 14 H2/H3 headings ("Holiday Gift Guide", "Currency", "Cart") before the page's H1. Product cards and trust badges also use H2/H3. Some collections have no H1 at all, e.g. <code>code-collection</code> and <code>under-eye-circles-1</code>.</li>
+<li><b>Structured data.</b> The only markup on collection pages is Organization. There's no CollectionPage, ItemList of products, BreadcrumbList or FAQPage.</li>
+<li><b>Page weight.</b> Collection HTML is 1.1–1.4 MB, with about 170 scripts and 14 third-party apps loading on every page. Server response measured 570–1,330 ms in FlyRank's crawl on 18 Dec 2026.</li>
+<li><b>Canonicals and indexing.</b> <code>staff-sale</code> now redirects to the homepage but still showed in Google (311 impressions). <code>/collections/types</code> URLs now return 404 but had 5,055 impressions across 72 URLs. Filter URLs (e.g. <code>/collections/self-care/mask</code>) canonicalize correctly but still show in Google. Internal collections have no noindex.</li>
+<li><b>Market versions.</b> <code>/en-row</code> collection URLs redirect to other market versions (<code>/en-eu</code>, <code>/en-us</code> or the UK URL). Hreflang and canonical pairs need checking so each market's collection is indexed once.</li>
+<li><b>Social images.</b> Most collections share one default og:image, so links shared on social or in chats show the same picture.</li>
+</ul>
+
+<h3>Technical checklist we'll work through</h3>
+<ol class="steps">
+<li>Fix the heading order: one H1 per collection, header and menu headings changed to non-heading tags.<span class="who">Template</span></li>
+<li>Add CollectionPage, ItemList, BreadcrumbList and FAQPage structured data.<span class="who">Template</span></li>
+<li>Add noindex rules for promotional, internal and filter URLs, and clean up canonicals.<span class="who">Template</span></li>
+<li>Check hreflang and canonicals across UK, US, EU and ROW versions.<span class="who">Template</span></li>
+<li>Improve loading speed: audit apps and scripts, lazy-load below-the-fold images, and measure Core Web Vitals before and after.<span class="who">Template</span></li>
+<li>Add internal links: related collections, breadcrumbs and links from blog articles to the matching collection.<span class="who">Template</span></li>
+</ol>
+<p class="note">We couldn't measure loading speed (Core Web Vitals) for this report because Google's PageSpeed service hit its daily limit. We'll take that baseline at the start of Phase 3.</p>
+</section>
+
+<section id="next">
+<p class="eyebrow">06 / Next steps</p>
+<div class="head"><h2>What happens next</h2></div>
+<p class="sub">Collections first, then product pages on a clean structure</p>
+<ol class="steps">
+<li>Send the full list of collection pages: keep, remove &amp; redirect, and noindex.<span class="who">FlyRank</span></li>
+<li>Review and approve the list, and flag any collections used in active campaigns, emails or ads.<span class="who">111SKIN</span></li>
+<li>Run the cleanup: merges, 301 redirects, noindex and empty collections.<span class="who">FlyRank</span></li>
+<li>Map keywords and optimize titles, descriptions, H1s, intro and bottom copy, and FAQs.<span class="who">FlyRank</span></li>
+<li>Apply technical fixes to the collection template on a preview theme for review.<span class="who">FlyRank</span></li>
+<li>Move to product pages, using the same approach on the cleaned structure.<span class="who">FlyRank</span></li>
+</ol>
+</section>
+</main>
+<footer>FlyRank · 111SKIN collections plan · December 2026</footer>
+<script>
+(function(){var links=[].slice.call(document.querySelectorAll('.nav a'));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+function set(i){links.forEach(function(a,j){var on=j===i;a.classList.toggle('active',on);if(on){a.setAttribute('aria-current','true');}else a.removeAttribute('aria-current')})}
+function spy(){var y=120,cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<=y)cur=i});
+if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)cur=secs.length-1;set(cur)}
+window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);spy();})();
+</script>
+</body>
+</html>
