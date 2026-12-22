@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Honestly pHresh collections cleanup</title>
+<meta name="claude:search" content="A FlyRank client report on the collection URLs of honestlyphresh.com. It maps all 13 collections to keep, rename, noindex or redirect, lists the link and product fixes that go with them, and ends with the decisions needed. Single-column layout with a dark green header and numbered sections; an SEO collection audit and cleanup plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#f6f9f8;color:#051f21;font:15px/1.7 Geist,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+code{font:12.6px/1.7 "JetBrains Mono",ui-monospace,monospace;color:#3a4f50;background:#edf2f0;border:.8px solid #dfe6e4;padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+.top{position:fixed;top:0;left:0;right:0;z-index:5;background:#051f21;color:#fff}
+.top-in{max-width:792px;margin:0 auto;padding:0 16px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:20px;font-weight:700;letter-spacing:-.8px;text-decoration:none}
+.nav{display:flex;gap:2px;overflow-x:auto}
+.nav a{flex:none;color:#c4d2cd;text-decoration:none;font-size:13px;padding:7px 11px;border-radius:999px;transition:background .2s,color .2s}
+.nav a:hover,.nav a.active{background:rgba(84,227,153,.12);color:#54e399}
+.wrap{max-width:792px;margin:64px auto 0;padding:40px 16px 64px}
+.hero{background:radial-gradient(at 90% 0%,rgba(84,227,153,.14),transparent 60%),#051f21;color:#fff;border-radius:20px;padding:36px 40px}
+.hero h1{margin:0;font-size:40px;line-height:1.1;font-weight:600;letter-spacing:-1.4px;text-wrap:balance}
+.hero h1 span{color:#54e399}
+.hero p{margin:12px 0 0;color:#b8cdc4;max-width:680px}
+section{padding:44px 0;border-bottom:.8px solid #dfe6e4}
+section:last-of-type{border-bottom:0}
+.eyebrow{margin:0 0 6px;font-size:11px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;color:#64787a}
+h2{margin:0;font-size:30px;line-height:1.2;font-weight:500;letter-spacing:-.6px}
+.owner{display:inline-block;vertical-align:middle;margin-left:8px;font-size:10px;line-height:1.2;font-weight:600;letter-spacing:1.1px;text-transform:uppercase;padding:3px 9px;border-radius:999px;color:#1a7a4a;background:rgba(84,227,153,.12)}
+.owner.you{color:#8c4900;background:rgba(245,166,35,.12)}
+section p.sub{margin:6px 0 0;font-size:14px;color:#56696a}
+h3{margin:32px 0 6px;font-size:17px;font-weight:500;letter-spacing:-.17px}
+section p{margin:0;color:#2c4243}
+section p.eyebrow{margin:0 0 6px;color:#64787a}
+section p+p{margin-top:12px}
+ul{list-style:none;margin:12px 0 0;padding:0}
+ul li{position:relative;padding:11px 0 11px 22px;color:#3a4f50;border-bottom:.8px solid #dfe6e4}
+ul li:last-child{border-bottom:0}
+ul li::before{content:"";position:absolute;left:2px;top:20px;width:7px;height:7px;border-radius:50%;background:#54e399}
+b{font-weight:600;color:#051f21}
+ol{list-style:none;margin:12px 0 0;padding:0;counter-reset:s}
+ol li{counter-increment:s;display:flex;gap:16px;align-items:flex-start;padding:12px 0;color:#3a4f50;border-bottom:.8px solid #dfe6e4}
+ol li:last-child{border-bottom:0}
+ol li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:#051f21;color:#7eefc1;font-size:12px;font-weight:600;display:grid;place-items:center}
+table{width:100%;margin-top:20px;border-collapse:collapse;font-size:14px;line-height:1.55}
+th{text-align:left;font-size:12px;font-weight:500;color:#56696a;padding:0 12px 8px 0;border-bottom:.8px solid #b9c7c3}
+td{vertical-align:top;padding:11px 12px 11px 0;color:#3a4f50;border-bottom:.8px solid #dfe6e4}
+th:last-child,td:last-child{padding-right:0}
+.n{text-align:right;padding-right:22px;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12px;line-height:1.3;font-weight:600;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.keep{color:#1a7a4a;background:rgba(84,227,153,.16)}
+.ren{color:#1d5a83;background:#e0edf5}
+.no{color:#46585a;background:#e3e9e8}
+.red{color:#8c4900;background:rgba(245,166,35,.16)}
+footer{border-top:.8px solid #dfe6e4;padding-top:20px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;color:#64787a}
+@media(max-width:700px){.top-in{flex-wrap:wrap;padding-block:8px}.nav{width:100%}.wrap{margin-top:104px;padding-top:24px}html{scroll-padding-top:120px}.hero{padding:28px 24px}.hero h1{font-size:30px}h2{font-size:25px}
+thead{display:none}tr{display:block;padding:12px 0;border-bottom:.8px solid #dfe6e4}td{display:block;border:0;padding:3px 0}.n{text-align:left}.n::after{content:" products"}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="#top">FlyRank</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#overview">Overview</a><a href="#redirects">Redirects</a><a href="#noindex">Noindex</a><a href="#rename">Renames</a><a href="#kept">Kept</a><a href="#links">Links</a><a href="#next">Next steps</a>
+  </nav>
+</div></header>
+
+<main class="wrap" id="top">
+<div class="hero">
+  <h1>Honestly pHresh collection issues &amp; <span>proposed cleanup</span></h1>
+  <p>What to redirect, noindex, rename and keep across the 13 collections on honestlyphresh.com, so optimization starts from a clean set.</p>
+</div>
+
+<section id="overview">
+  <p class="eyebrow">01 / Overview</p>
+  <h2>From 13 indexable collections to 8</h2>
+  <p class="sub">Every URL in the collections sitemap, and what happens to it</p>
+  <table>
+    <thead><tr><th>Collection today</th><th class="n">Products</th><th>Action</th><th>Result</th></tr></thead>
+    <tbody>
+    <tr><td><code>/collections/deodorant</code></td><td class="n">17</td><td><span class="tag keep">Keep</span></td><td>Main deodorant category</td></tr>
+    <tr><td><code>/collections/mens-deodorant-sticks</code></td><td class="n">4</td><td><span class="tag keep">Keep</span></td><td>Men's sticks</td></tr>
+    <tr><td><code>/collections/paper-twist-ups</code></td><td class="n">4</td><td><span class="tag keep">Keep</span></td><td>Paper twist-ups</td></tr>
+    <tr><td><code>/collections/deodorant-sprays</code></td><td class="n">3</td><td><span class="tag keep">Keep</span></td><td>Sprays</td></tr>
+    <tr><td><code>/collections/feminine-wash</code></td><td class="n">3</td><td><span class="tag keep">Keep</span></td><td>Feminine wash</td></tr>
+    <tr><td><code>/collections/deodorant-sticks-2</code></td><td class="n">10</td><td><span class="tag ren">Rename</span></td><td><code>/collections/deodorant-sticks</code></td></tr>
+    <tr><td><code>/collections/deodorant-sticks-1</code></td><td class="n">6</td><td><span class="tag ren">Rename</span></td><td><code>/collections/womens-deodorant-sticks</code></td></tr>
+    <tr><td><code>/collections/all-products</code></td><td class="n">20</td><td><span class="tag ren">Rename</span></td><td><code>/collections/all</code>, replacing Shopify's automatic page</td></tr>
+    <tr><td><code>/collections/for-women-new</code></td><td class="n">4</td><td><span class="tag no">Noindex</span></td><td>Stays live for campaigns</td></tr>
+    <tr><td><code>/collections/clients-favourites</code></td><td class="n">6</td><td><span class="tag no">Noindex</span></td><td>Stays live on the homepage</td></tr>
+    <tr><td><code>/collections/body-care</code></td><td class="n">4</td><td><span class="tag red">Redirect</span></td><td><code>/collections/feminine-wash</code></td></tr>
+    <tr><td><code>/collections/soothe</code></td><td class="n">1</td><td><span class="tag red">Redirect</span></td><td><code>/products/soothe-post-wax-and-shave-oil</code>, if no more Soothe oils will be added</td></tr>
+    <tr><td><code>/collections/travel-size-prebiotic-deodorant-stone</code></td><td class="n">0</td><td><span class="tag red">Redirect</span></td><td><code>/collections/deodorant</code></td></tr>
+    </tbody>
+  </table>
+  <h3>How we checked</h3>
+  <p>We read the sitemap on 22 December 2026, compared the product list of every collection, and crawled all 247 sitemap URLs for links to collections. This review covers site structure, not rankings, clicks or backlinks.</p>
+</section>
+
+<section id="redirects">
+  <p class="eyebrow">02 / Duplicates and redirects</p>
+  <h2>Remove three collections, merge one<span class="owner">Our team</span></h2>
+  <p class="sub">Collections that repeat another page or have nothing to sell</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>Two "all products" pages.</b> The main navigation links to <code>/collections/all</code>, Shopify's automatic page. The sitemap lists <code>/collections/all-products</code> instead, which has one link, from <code>/pages/learn-about-us</code>. Each has a canonical pointing to itself, so they compete.</li>
+    <li><b>Body Care repeats Feminine Wash.</b> It holds the same three washes plus the Soothe oil, which is out of stock until January. No page links to it.</li>
+    <li><b>Soothe is a one-product collection.</b> It shows only the Soothe oil, so it competes with that product's own page. No page links to it.</li>
+    <li><b>Travel Size is empty.</b> It shows "Sorry, there are no products in this collection", yet the homepage hero button "Try the travel sizes" sends visitors there.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>One "all products" page.</b> Change the handle of <code>all-products</code> to <code>all</code>. It takes over the URL the navigation already uses, with a title, description and product order we control. The old URL redirects to it.</li>
+    <li><b>Body Care.</b> Redirect to <code>/collections/feminine-wash</code>.</li>
+    <li><b>Soothe.</b> Redirect to <code>/products/soothe-post-wax-and-shave-oil</code>. This is done only if no more Soothe oils will be added. If more are planned, the collection stays.</li>
+    <li><b>Travel Size.</b> Repoint the homepage button first, then redirect to <code>/collections/deodorant</code>.</li>
+    <li><b>Order matters.</b> Shopify redirects <a href="https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect">only work once the old URL stops loading</a>, so each collection is deleted or unpublished before its redirect can take effect.</li>
+  </ul>
+</section>
+
+<section id="noindex">
+  <p class="eyebrow">03 / Promo collections</p>
+  <h2>Noindex two promo collections<span class="owner">Our team</span></h2>
+  <p class="sub">Useful for shoppers and campaigns, but not as search landing pages</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>New For Women.</b> All 4 products are already in the women's sticks collection. Three were published in 2022 and 2023, and the only new one, Sugared Snow, is sold out. No page links to it.</li>
+    <li><b>Customer Favorites.</b> A hand-picked set of 6 products, all of which are in other collections. It is linked from the homepage and <code>/pages/purchase-wholesale</code>.</li>
+    <li><b>Both are open to search engines.</b> They are in the sitemap with no robots tag, and both use the sitewide default meta description.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>Hide from search.</b> Set the <code>seo.hidden</code> metafield to <code>1</code> on both. Shopify then <a href="https://shopify.dev/docs/apps/build/marketing-analytics/optimize-storefront-seo">adds noindex and nofollow</a> and drops them from the sitemap.</li>
+    <li><b>Side effect.</b> The two collections also stop appearing in the store's own search. Their products are not affected, and direct links keep working.</li>
+    <li><b>If New For Women is no longer used,</b> delete it and redirect to the women's sticks collection instead.</li>
+    <li><b>Rule for the future.</b> Every new sale, seasonal or campaign collection gets the same setting on the day it is created.</li>
+  </ul>
+</section>
+
+<section id="rename">
+  <p class="eyebrow">04 / Renames</p>
+  <h2>Clean URLs for the stick collections<span class="owner">Our team</span></h2>
+  <p class="sub">Best done now, before new content and links build on the old URLs</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>Numbered handles.</b> <code>deodorant-sticks-1</code> is the women's collection and <code>deodorant-sticks-2</code> is all sticks. Nothing in either URL says so.</li>
+    <li><b>They look like duplicates but are not.</b> The 10 products in <code>-2</code> are exactly the 6 women's and 4 men's sticks combined. That is a valid parent category with two subcategories.</li>
+    <li><b>The best URL is taken by a redirect.</b> <code>/collections/deodorant-sticks</code> currently redirects to <code>-2</code>.</li>
+    <li><b>The women's collection is the most linked.</b> 74 of 166 articles link to <code>deodorant-sticks-1</code>.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>All sticks.</b> Delete the existing redirect, then rename <code>deodorant-sticks-2</code> to <code>deodorant-sticks</code>. Change the title from "Deodorant-Sticks" to "Deodorant Sticks".</li>
+    <li><b>Women's sticks.</b> Rename <code>deodorant-sticks-1</code> to <code>womens-deodorant-sticks</code>, matching <code>mens-deodorant-sticks</code>.</li>
+    <li><b>Redirect both old URLs.</b> Keep "Create a URL redirect" ticked when changing each handle.</li>
+  </ul>
+</section>
+
+<section id="kept">
+  <p class="eyebrow">05 / Kept collections</p>
+  <h2>Correct what the kept collections show<span class="owner">Our team</span></h2>
+  <p class="sub">Product assignments and the collection index</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>Sublime Santal is missing from Prebiotic Deodorant.</b> It is the only deodorant not in <code>/collections/deodorant</code>.</li>
+    <li><b>Festive Forest is hard to find.</b> It is in stock but sits in only one collection, <code>/collections/deodorant</code>, and has no product type set.</li>
+    <li><b>All Products is incomplete.</b> It has 20 of the 22 real products. Festive Forest and Sugared Snow are missing.</li>
+    <li><b>A bundle placeholder is in the catalog.</b> <code>/collections/all</code> includes <code>/products/demo</code> ("pHresh Bundles") with a price of 0.00.</li>
+    <li><b>The collection index is unfinished.</b> <code>/collections</code> is titled "Shop all" but shows only grey placeholder tiles labelled "Collection". It returns 200 and can be indexed.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>Fix assignments.</b> Add Sublime Santal to <code>deodorant</code>, add Festive Forest to the stick collections it belongs in and set its product type.</li>
+    <li><b>Complete All Products.</b> Add the two missing products and leave the bundle placeholder out.</li>
+    <li><b>Finish the index page.</b> Show the 8 kept collections on <code>/collections</code> with real images and names.</li>
+  </ul>
+
+  <h3>Left for the optimization phase</h3>
+  <ul>
+    <li><b>Meta descriptions.</b> Four of the 8 kept collections use the same default as the homepage: <code>deodorant</code>, <code>all-products</code> and both numbered stick collections. Men's sticks has a blank one.</li>
+    <li><b>Titles.</b> Only Feminine Wash has a written title tag. The other 7 use the collection name.</li>
+    <li><b>Intro copy.</b> The same five collections have no description on the page.</li>
+    <li><b>Template.</b> Every collection outputs its H1 twice, breadcrumbs are switched off in the theme, and there is no <code>CollectionPage</code> or <code>BreadcrumbList</code> schema.</li>
+  </ul>
+</section>
+
+<section id="links">
+  <p class="eyebrow">06 / Internal links</p>
+  <h2>Point every link at the final URL<span class="owner">Our team</span></h2>
+  <p class="sub">So links do not rely on redirects after the cleanup</p>
+
+  <h3>What we found</h3>
+  <ul>
+    <li><b>Links to URLs that will change.</b> 74 articles and <code>/pages/for-women</code> link to <code>deodorant-sticks-1</code>. The button row on every collection page and 1 article link to <code>deodorant-sticks-2</code>.</li>
+    <li><b>Five articles already link through old redirects.</b> The old URLs are <code>men-s-deodorant-sticks</code>, <code>women-s-deodorant-sticks</code>, <code>natural-deodorants</code>, <code>foaming-feminine-wash</code> and <code>deodorant-sticks</code>.</li>
+    <li><b>Two old redirects go to the wrong place.</b> <code>natural-deodorants</code> goes to the homepage, and <code>men-s-deodorant-sticks</code> goes to <code>/pages/for-men</code> instead of the men's collection.</li>
+    <li><b>Mislabelled homepage tile.</b> "Women's Prebiotic deodorants" opens <code>/collections/deodorant</code>, which includes men's sticks.</li>
+    <li><b>An admin link is public.</b> The popular searches list in the header search contains a raw <code>admin.shopify.com</code> URL.</li>
+    <li><b>Pages that compete with collections.</b> <code>/pages/for-men</code> shows the same 4 products as the men's collection. <code>/pages/shop-all</code> and <code>/pages/our-products</code> are nearly blank and in the sitemap.</li>
+  </ul>
+
+  <h3>Our proposal</h3>
+  <ul>
+    <li><b>Update all links.</b> Change the articles, <code>/pages/for-women</code>, <code>/pages/learn-about-us</code> and the collection button row to the final URLs.</li>
+    <li><b>Correct the old redirects.</b> Send <code>natural-deodorants</code> to <code>/collections/deodorant</code>, <code>men-s-deodorant-sticks</code> to the men's collection, and <code>women-s-deodorant-sticks</code> straight to its new URL.</li>
+    <li><b>Fix the homepage.</b> Link the women's tile to the women's sticks collection and repoint the travel size button.</li>
+    <li><b>Remove the admin link</b> from the popular searches menu.</li>
+    <li><b>Redirect the two blank pages</b> to <code>/collections/all</code>.</li>
+    <li><b>Merge For Men into the men's collection.</b> Move its banner and FAQ to the collection, update the navigation, then redirect the page. Keep <code>/pages/for-women</code>, which spans four collections.</li>
+  </ul>
+</section>
+
+<section id="next">
+  <p class="eyebrow">07 / Next steps</p>
+  <h2>Decisions needed from your team<span class="owner you">Your input</span></h2>
+  <p class="sub">What we need before we change anything</p>
+  <ol>
+    <li><p><b>Approve the action table</b> in section 01, including the three renames.</p></li>
+    <li><p><b>Tell us if travel sizes are coming back.</b> If they return soon, we keep that collection, noindexed until it has products.</p></li>
+    <li><p><b>Confirm if any ad, email or QR code uses New For Women.</b> If not, we redirect it instead of noindexing it.</p></li>
+    <li><p><b>Approve merging For Men</b> into the men's collection.</p></li>
+  </ol>
+</section>
+
+<footer><span>FlyRank · Honestly pHresh collections cleanup</span><span>December 2026</span></footer>
+</main>
+<script>
+{
+const links=[...document.querySelectorAll('.nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const mark=()=>{
+  let i=0;secs.forEach((s,k)=>{if(s.getBoundingClientRect().top<160)i=k});
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)i=secs.length-1;
+  links.forEach((a,k)=>a.classList.toggle('active',k===i));
+};
+addEventListener('scroll',mark,{passive:true});mark();
+}
+</script>
+</body>
+</html>
