@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barimelts three-month plan</title>
+<meta name="claude:search" content="A FlyRank client report setting out a three-month SEO, AI visibility and sales plan for Barimelts. It covers content topics, blog templates, site structure cleanup, collection and product page optimization and weekly Reddit replies, with tables, bar charts and page layout mock-ups. Dark green hero, mint summary band and white cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light;
+  --ink:#051f21;--ink-800:#1f2b2c;--deep:#0b2224;--mint:#54e399;--green:#0d7a4a;
+  --paper:#f8faf9;--mist:#f0f4f2;--white:#fff;--line:#e3e5e4;--line-2:#d3d6d5;
+  --font:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --fg:var(--ink);--body:var(--ink-800);--muted:rgba(5,31,33,.66);--rule:var(--line);--surface:var(--white)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--body);font:400 16px/24px var(--font);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}
+h1,h2,h3,h4{color:var(--fg);text-wrap:balance}p{text-wrap:pretty}
+a{color:inherit}b{font-weight:600;color:var(--fg)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto}
+section,.hero,footer{padding:80px 48px;position:relative}
+.paper{background:var(--paper)}.mist{background:var(--mist)}.white{background:var(--white);border-block:1px solid var(--line)}
+.panel{--fg:#f9f9f9;--body:rgba(255,255,255,.85);--muted:rgba(255,255,255,.66);--rule:rgba(255,255,255,.1);color:var(--body)}
+.h-part{font-size:56px;font-weight:700;line-height:64px;letter-spacing:-.03em}
+.h-sec{font-size:40px;font-weight:700;line-height:48px;letter-spacing:-.025em}
+.h-sub{font-size:28px;font-weight:600;line-height:36px;letter-spacing:-.02em}
+.h-card{font-size:20px;font-weight:600;line-height:26px;letter-spacing:-.01em;margin-bottom:12px}
+.prose{display:flex;flex-direction:column;gap:12px;max-width:760px;margin-top:16px}
+.h-part+.prose{margin-top:20px;font-size:18px;line-height:28px}
+.pill{display:inline-flex;font-size:13px;font-weight:500;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;border:1px solid var(--line-2);background:var(--white);color:var(--green);margin-bottom:12px}
+.eye{font-size:12px;font-weight:500;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.panel .eye{color:var(--mint)}
+.note{font-size:13px;line-height:1.5;color:var(--muted);margin-top:16px}
+.sub{margin-top:56px}.mt{margin-top:28px}.mt2{margin-top:20px}
+code{font:inherit;font-weight:500;overflow-wrap:anywhere}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(5,31,33,.94);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.08);color:#fff}
+.bar{display:flex;align-items:center;gap:28px;height:72px;padding:0 48px}
+.logo{display:block;width:88px;height:29px;flex:none}
+.links{display:flex;gap:2px}.links a{position:relative;text-decoration:none;white-space:nowrap;font-size:14px;font-weight:500;line-height:20px;padding:7px 11px;border-radius:10px;color:rgba(255,255,255,.72)}
+.links a:hover,.links a.on{color:#fff}
+.links a.on::after{content:"";position:absolute;left:11px;right:11px;bottom:-3px;height:2px;border-radius:2px;background:var(--mint)}
+.meta{margin-left:auto;font-size:13px;color:rgba(255,255,255,.64);white-space:nowrap}
+.burger{display:none;margin-left:auto}
+.burger summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.14)}
+.burger summary::-webkit-details-marker{display:none}
+.burger nav{position:absolute;left:0;right:0;top:72px;background:var(--deep);padding:12px 20px 24px;border-bottom:1px solid rgba(255,255,255,.1)}
+.burger nav a{display:block;padding:10px 0;text-decoration:none;font-size:17px;color:#fff}
+/* hero */
+.hero{overflow:hidden;background:var(--ink);padding-top:96px;padding-bottom:240px;color:rgba(255,255,255,.84)}
+.hero .wrap{position:relative;z-index:1}
+.over{font-size:12px;line-height:1.5;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}
+.hero h1{color:#fff;font-size:72px;font-weight:700;line-height:80px;letter-spacing:-.035em}
+.hero .lead{max-width:700px;margin-top:24px;font-size:20px;line-height:28px}
+.hero .src{margin-top:28px;font-size:13px;color:rgba(255,255,255,.64)}
+.field{position:absolute;left:0;right:0;bottom:0;width:100%;height:262px;-webkit-mask-image:linear-gradient(transparent 8%,#000 55%);mask-image:linear-gradient(transparent 8%,#000 55%)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;line-height:20px;padding:14px 26px;border-radius:999px;text-decoration:none;border:1px solid transparent}
+.btn:hover{filter:brightness(1.08)}.btn svg{width:15px;height:15px}
+.btn.mint{background:var(--mint);color:var(--ink)}.btn.ghost{border-color:rgba(255,255,255,.28);color:#fff}
+/* mint band */
+.numbers{background:linear-gradient(#fff -50%,#55e399 100%);overflow:hidden;--fg:#062b23;--body:rgba(6,43,35,.86);color:var(--body)}
+.numbers .wrap{position:relative}
+.waves{position:absolute;inset:0;width:100%;height:100%}
+.find{background:#fff;border-radius:20px;padding:36px;margin-top:32px;--body:var(--ink-800);color:var(--body)}
+.checks{list-style:none}
+.checks li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--rule)}
+.checks li:first-child{border-top:0;padding-top:0}.checks li:last-child{padding-bottom:0}
+.checks li::before{content:"";width:18px;height:18px;margin-top:3px;background:var(--green);-webkit-mask:var(--ck) center/contain no-repeat;mask:var(--ck) center/contain no-repeat;--ck:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10.5l4 4 8-9'/%3E%3C/svg%3E")}
+.panel .checks li::before{background:var(--mint)}
+.find .checks li{padding:18px 0}.find .checks li:first-child{padding-top:0}.find .checks li:last-child{padding-bottom:0}
+/* layout */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card,.panel{border-radius:20px;padding:28px}
+.card{background:var(--surface);border:1px solid var(--rule)}.white .card{background:var(--paper)}
+.panel{background:linear-gradient(160deg,#132628,#0b2224);border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 64px rgba(5,31,33,.12)}
+a.card{text-decoration:none;color:inherit}a.card:hover{border-color:var(--green)}
+.card .h-sub{margin-bottom:8px}
+.tile .k{font-size:16px;font-weight:600;color:var(--fg)}
+.tile .n{display:block;font-size:40px;font-weight:700;line-height:48px;letter-spacing:-.03em;color:var(--fg);margin:12px 0 4px;font-variant-numeric:tabular-nums}
+.tile .s{font-size:14px;line-height:1.5;color:var(--muted)}
+.big{font-size:56px;font-weight:700;line-height:1.05;letter-spacing:-.035em;color:var(--mint);font-variant-numeric:tabular-nums}
+.vs{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;margin:4px 0 8px}
+.vs .off{color:rgba(255,255,255,.5)}.vs svg{width:26px;height:26px;color:rgba(255,255,255,.45)}
+/* tables */
+.tw{overflow-x:auto;margin:0 -8px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45;font-variant-numeric:tabular-nums}
+.wide{min-width:660px}
+th{font-size:13px;font-weight:500;color:var(--muted);vertical-align:bottom}
+th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--rule)}td{vertical-align:top;color:var(--body)}
+tbody tr:last-child td{border-bottom:0}
+th.n,td.n{text-align:right;white-space:nowrap}td.nb{white-space:nowrap}
+td:first-child{color:var(--fg)}
+.gap th:last-child,.gap td:last-child{padding-left:32px}
+tr.hl td{font-weight:600;color:var(--fg)}tr.hl td:first-child{box-shadow:inset 3px 0 0 var(--mint);padding-left:14px}
+/* bars */
+.bars{display:grid;gap:12px;margin-top:20px}
+.bars div{display:grid;grid-template-columns:132px minmax(0,1fr) 84px;gap:12px;align-items:center;font-size:14px;line-height:20px}
+.bars i{display:block;height:22px;border-radius:4px;background:var(--mint);min-width:2px}.bars i.m{background:#4d6f6d}
+.bars em{font-style:normal;text-align:right;color:#f9f9f9;font-weight:500;font-variant-numeric:tabular-nums}
+/* steps */
+.steps{list-style:none;counter-reset:s;margin-top:20px;max-width:900px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line-2)}
+.steps li:first-child{border-top:0;padding-top:0}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--mint);font-size:15px;font-weight:600}
+.steps p{padding-top:6px}
+/* page mock-ups */
+.pair{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:40px}
+.mock{border-radius:12px;background:#0a1b1d;border:1px solid rgba(255,255,255,.12);padding:14px;display:grid;gap:8px;font-size:13px;line-height:18px;margin-top:4px}
+.mock .b{border-radius:8px;padding:9px 12px;background:rgba(255,255,255,.07);color:rgba(255,255,255,.66)}
+.mock .new{background:rgba(84,227,153,.12);box-shadow:inset 0 0 0 1px rgba(84,227,153,.55);color:#eafff3;font-weight:500}
+.mock .t{font-size:17px;line-height:22px;font-weight:600;padding-block:12px}
+.mock .img{min-height:76px;display:grid;place-items:center}
+.mock .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.mock .row u{display:block;height:44px;border-radius:6px;background:rgba(84,227,153,.28)}.mock .b:not(.new) .row u{background:rgba(255,255,255,.12)}
+.mock .two{display:grid;grid-template-columns:1fr 1.2fr;gap:8px}.mock .two>div{display:grid;gap:8px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin-top:14px}
+.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;background:rgba(255,255,255,.25)}.key .k1::before{background:var(--mint)}
+.mock small{display:block;font-size:13px;line-height:18px;font-weight:400;letter-spacing:0;opacity:.75;margin-top:2px}
+.mock .qa{margin-top:8px;padding-top:8px;border-top:1px solid rgba(84,227,153,.25);font-weight:400;color:rgba(255,255,255,.78)}.mock .qa b{display:block;color:#fff}
+.tpl{padding-top:56px;margin-top:56px;border-top:1px solid var(--line-2);scroll-margin-top:24px}
+.now{margin-top:20px;padding:14px 18px;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.g4>a.card{padding:24px}
+.eng{margin-top:32px}.eng .card{background:#fff;--fg:var(--ink);--body:var(--ink-800);color:var(--body);border-color:transparent}
+.full{grid-column:1/-1}
+.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}.cta .h-sub{margin-bottom:6px}.cta>div{flex:1 1 320px}.cta .btn{flex:none}
+#pages td a{text-underline-offset:3px;text-decoration-color:var(--green)}
+.np th:nth-child(1){width:28%}.np th:nth-child(2){width:20%}.np th:nth-child(3){width:25%}
+.v{display:block;font-size:13px;line-height:19px;color:var(--muted)}
+.pg{display:flex;flex-direction:column}.pg .tg{margin-top:16px;padding-top:16px;border-top:1px solid var(--rule);font-size:15px}.pg .ex{margin-top:auto;padding-top:14px;font-weight:600}.pg .ex a{text-underline-offset:3px;text-decoration-color:var(--green)}
+/* reddit */
+.red td:nth-child(1){width:19%}.red td:nth-child(2){width:27%}.red td:nth-child(3){width:20%}
+.comm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.comm .s{font-size:14px;color:var(--muted);margin-bottom:4px}
+.thread{border-radius:12px;background:#0a1b1d;border:1px solid rgba(255,255,255,.12);padding:18px;font-size:15px;line-height:23px}
+.who{font-size:13px;line-height:18px;color:var(--muted);margin-bottom:6px}
+.ans{margin-top:16px;padding-left:16px;border-left:2px solid rgba(255,255,255,.18);display:grid;gap:10px}.ans .who{margin-bottom:0}
+.hi{padding:10px 12px;border-radius:8px;background:rgba(84,227,153,.12);box-shadow:inset 0 0 0 1px rgba(84,227,153,.55);color:#eafff3}
+.rules{gap:0 48px}
+@media(max-width:860px){.comm{grid-template-columns:minmax(0,1fr);gap:14px}.rules ul+ul{border-top:1px solid var(--rule);margin-top:12px;padding-top:12px}}
+/* topic lists */
+details.card+details.card{margin-top:14px}
+details.card{padding:0}details.card summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px 16px;padding:20px 28px;font-size:20px;line-height:26px;font-weight:600;color:var(--fg)}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary span{font-size:14px;font-weight:400;color:var(--muted)}
+details.card summary::after{content:"";margin-left:auto;flex:none;width:9px;height:9px;border:solid var(--green);border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open].card summary::after{transform:rotate(225deg)}
+details.card .tw{margin:0;padding:0 20px 16px}
+/* footer */
+footer{background:var(--deep);color:rgba(255,255,255,.66);padding-top:64px;padding-bottom:40px;font-size:13px;line-height:1.5}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.fcols a{display:block;text-decoration:none;padding:6px 0;color:rgba(255,255,255,.8)}.fcols a:hover{color:#fff}
+.fcols p{margin-top:16px;max-width:300px}
+.fend{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.08)}
+@media (max-width:1100px){.meta{display:none}}
+@media (max-width:1020px){.links{display:none}.burger{display:block}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media (max-width:860px){
+  .h-part{font-size:36px;line-height:44px}.hero h1{font-size:44px;line-height:52px}.h-sec{font-size:28px;line-height:36px}.h-sub{font-size:22px;line-height:28px}.h-card{font-size:18px;line-height:24px}
+  .hero .lead,.h-part+.prose{font-size:16px;line-height:24px}
+  section,.hero,footer{padding-left:20px;padding-right:20px}section{padding-top:56px;padding-bottom:56px}.bar{padding:0 20px}
+  .hero{padding-top:56px;padding-bottom:200px}.field{height:215px}
+  .g2,.g3{grid-template-columns:minmax(0,1fr)}.sub{margin-top:44px}.big{font-size:44px}.tile .n{font-size:32px;line-height:40px}
+}
+@media (max-width:560px){.card,.panel,.find{padding:20px}table{font-size:14px}.bars div{grid-template-columns:104px minmax(0,1fr) 74px;gap:8px;font-size:13px}.fcols{grid-template-columns:1fr 1fr}.fcols>div:first-child{grid-column:1/-1}details.card summary{padding:16px 20px;flex-wrap:wrap}details.card .tw{padding:0 12px 12px}}
+@media (max-width:420px){.g4{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}header{position:static}.links,.burger,.btns{display:none!important}.card,.panel,tr,.steps li{break-inside:avoid}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 962 317"><path d="M0 78.0859H124.447V100.939H27.5305V160.22H99.8775V181.748H27.5305V263.882H0V78.0859Z" fill="#F9F9F9"></path><path d="M136.462 67.4407H163.723V263.868H136.462V67.4407Z" fill="#F9F9F9"></path><path d="M184.169 292.595C188.845 294.367 194.598 295.26 201.441 295.26C207.732 295.26 212.691 293.711 216.29 290.614C219.889 287.517 223.134 282.508 226.01 275.602L232.216 260.715L189.695 164.225C206.67 164.225 221.958 174.34 228.362 189.826L246.796 234.402L276.509 161.95C282.856 146.464 298.131 136.321 315.091 136.321L256.785 278.267C251.387 291.563 244.954 301.259 237.487 307.37C230.02 313.481 220.343 316.537 208.469 316.537C198.749 316.537 190.659 315.56 184.169 313.607V292.595Z" fill="#53E399"></path><path d="M332.576 78.0859H408.437C428.585 78.0859 444.072 82.8714 454.869 92.4424C465.665 102.013 471.064 116.007 471.064 134.437C471.064 148.082 467.38 159.648 459.998 169.122C452.616 178.609 442.187 185.027 428.684 188.389L470.256 263.882H441.635L401.409 190.524H360.106V263.882H332.576V78.0859ZM403.832 167.657C415.89 167.657 425.468 164.866 432.581 159.286C439.694 153.705 443.25 145.417 443.25 134.437C443.25 122.383 439.779 113.789 432.864 108.654C425.935 103.52 416.258 100.939 403.846 100.939H360.12V167.657H403.846H403.832Z" fill="#F9F9F9"></path><path d="M494.74 256.041C485.29 248.158 480.571 237.485 480.571 224.008C480.571 209.833 485.119 198.894 494.202 191.179C503.284 183.478 516.206 179.613 532.94 179.613C550.75 179.613 565.869 183.157 578.295 190.244V183.603C578.295 173.502 575.192 166.024 568.986 161.141C562.78 156.272 553.018 153.83 539.699 153.83C531.778 153.83 524.084 154.583 516.617 156.09C509.15 157.597 502.448 159.676 496.511 162.341V140.548C501.91 138.065 508.924 136.069 517.567 134.563C526.21 133.056 534.569 132.302 542.674 132.302C564.084 132.302 579.967 136.948 590.325 146.254C600.668 155.56 605.854 168.452 605.854 184.929V263.868H580.208V249.512C574.625 255.539 568.008 260.101 560.371 263.198C552.72 266.296 543.411 267.844 532.43 267.844C516.773 267.844 504.219 263.896 494.769 256.013L494.74 256.041ZM562.624 242.354C569.638 238.992 574.866 234.29 578.281 228.263V210.991C566.577 203.554 553.542 199.829 539.146 199.829C528.703 199.829 520.925 201.824 515.796 205.815C510.666 209.805 508.102 215.874 508.102 224.022C508.102 239.62 518.445 247.419 539.146 247.419C547.789 247.419 555.611 245.731 562.638 242.368L562.624 242.354Z" fill="#F9F9F9"></path><path d="M624.514 136.293H650.968V154.639C657.089 147.022 664.599 141.399 673.511 137.758C682.423 134.13 691.732 132.302 701.452 132.302C718.724 132.302 731.59 136.823 740.049 145.864C748.508 154.904 752.744 167.042 752.744 182.278V263.882H725.483V184.943C725.483 164.21 715.409 153.844 695.246 153.844C686.603 153.844 678.555 155.839 671.088 159.829C663.621 163.82 657.188 169.889 651.79 178.036V263.896H624.529V136.307L624.514 136.293Z" fill="#F9F9F9"></path><path d="M771.433 67.4407H798.694V263.868H771.433V67.4407ZM798.964 199.285L858.629 136.293H891.828L831.907 199.285L898.048 263.882H864.85L798.978 199.285H798.964Z" fill="#F9F9F9"></path><path d="M887.906 0H902.33L935.047 81.9704H919.92L912.415 63.0902H877.703L870.315 81.9704H855.071L887.906 0ZM908.31 50.7771L895.059 15.9485L881.808 50.7771H908.31Z" fill="#F9F9F9"></path><path d="M946.741 0H961.634V81.9704H946.741V0Z" fill="#F9F9F9"></path></symbol></svg>
+<header><div class="bar">
+<a href="#top" aria-label="FlyRank, back to top"><svg class="logo" viewBox="0 0 962 317" role="img" aria-label="FlyRank AI"><use href="#logo"/></svg></a>
+<nav class="links" aria-label="Sections"><a href="#summary">Summary</a><a href="#content">Content</a><a href="#templates">Blog templates</a><a href="#cleanup">Site cleanup</a><a href="#collections">Collections</a><a href="#products">Products</a><a href="#pages">New pages</a><a href="#reddit">Reddit</a><a href="#engine">Growth engine</a></nav>
+<span class="meta">Barimelts · December 2026</span>
+<details class="burger"><summary aria-label="Menu"><svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 1h16M1 7h16M1 13h16"/></svg></summary><nav aria-label="Sections, mobile"><a href="#summary">Summary</a><a href="#content">Content</a><a href="#templates">Blog templates</a><a href="#cleanup">Site cleanup</a><a href="#collections">Collections</a><a href="#products">Products</a><a href="#pages">New pages</a><a href="#reddit">Reddit</a><a href="#engine">Growth engine</a></nav></details>
+</div></header>
+<main>
+<div class="hero" id="top"><svg class="field" id="field" viewBox="0 0 1600 420" preserveAspectRatio="none" fill="none" stroke="#54e399" stroke-width="1.2" aria-hidden="true"></svg>
+<div class="wrap"><p class="over">Barimelts</p>
+<h1>The plan to grow Barimelts in search, AI and sales</h1>
+<p class="lead">This report sets out what FlyRank will do over the next three months: publish new content, rebuild the blog templates, clean up the site, optimize collections and product pages, and build the pages buyers still need.</p>
+<div class="btns"><a class="btn mint" href="#summary">Executive summary <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h12M9.5 3.5L14 8l-4.500 4.500"/></svg></a><a class="btn ghost" href="#order">What we'll do</a></div>
+<p class="src">Three-month plan · December 2026</p></div></div>
+
+<section class="numbers" id="summary"><svg class="waves" viewBox="0 0 1600 1000" preserveAspectRatio="none" fill="none" stroke="#062b23" stroke-opacity=".055" stroke-width="1.4" aria-hidden="true"></svg>
+<div class="wrap"><h2 class="h-part">Executive summary</h2>
+<div class="prose"><p>Barimelts' product pages already turn visits into orders, but the site makes Google choose between competing pages and gives AI assistants little to quote. The work below fixes that in order, so each step supports the next.</p></div>
+<div class="find"><ul class="checks">
+<li><p><b>Content comes first.</b> We publish <b>59 new articles</b> on topics with about <b>1.96 million</b> combined monthly searches. Each one leads to a matching collection or product.</p></li>
+<li><p><b>New blog templates turn readers into shoppers.</b> Today <b>87 of 141</b> articles have no link to a product or collection beyond the newsletter signup.</p></li>
+<li><p><b>The cleanup removes competing pages.</b> The sitemap goes from <b>293 URLs to about 199</b>, with one clear page for each search.</p></li>
+<li><p><b>Collections are the biggest gap.</b> None of the <b>31</b> collection pages has an H1, breadcrumbs or structured data.</p></li>
+<li><p><b>Product pages close the sale.</b> <b>26 of 28</b> load too slowly and all <b>28</b> lack breadcrumb data, so we fix the template and improve the copy.</p></li>
+<li><p><b>New pages help people decide.</b> We build pages the site does not have yet, such as a vitamin routine builder and a brand comparison.</p></li>
+<li><p><b>Reddit runs every week alongside.</b> Helpful replies from real, identified Barimelts accounts can build visibility in Google and AI answers.</p></li>
+</ul></div></div></section>
+
+<section class="paper" id="order"><div class="wrap"><h2 class="h-part">What we'll do, in order</h2>
+<div class="prose"><p>Articles need time to rank, so they start first and continue throughout. The cleanup comes before optimization, so no effort goes into pages that are about to be redirected.</p></div>
+<div class="g3" style="margin-top:32px">
+<a class="card" href="#content"><p class="eye">Step 1</p><h3 class="h-sub">Content generation</h3><p>59 articles across eight topic groups, each linked to what Barimelts sells.</p></a>
+<a class="card" href="#templates"><p class="eye">Step 2</p><h3 class="h-sub">Blog templates</h3><p>Four templates that make every article easier to find, trust and buy from.</p></a>
+<a class="card" href="#cleanup"><p class="eye">Step 3</p><h3 class="h-sub">Site structure cleanup</h3><p>Redirect duplicates, noindex promotions and remove blank pages.</p></a>
+<a class="card" href="#collections"><p class="eye">Step 4</p><h3 class="h-sub">Collections</h3><p>Copy, FAQs and technical fixes, so they can rank for category searches.</p></a>
+<a class="card" href="#products"><p class="eye">Step 5</p><h3 class="h-sub">Product pages</h3><p>Clearer copy, faster pages and complete product data.</p></a>
+<a class="card" href="#pages"><p class="eye">Step 6</p><h3 class="h-sub">New pages</h3><p>Pages that help people plan, compare and pay.</p></a>
+<a class="card full" href="#reddit"><p class="eye">Every week</p><h3 class="h-sub">Reddit replies</h3><p>Useful answers in the communities where customers ask questions.</p></a>
+</div></div></section>
+
+<section class="white" id="content"><div class="wrap"><span class="pill">Step 1</span><h2 class="h-part">Content generation</h2>
+<div class="prose"><p>The content plan covers six months, December to May, with 107 topics. The next three months hold 59 articles still to publish. They answer the questions customers ask before they buy: which vitamins they need, how much to take and what their symptoms mean.</p></div>
+<div class="g2" style="margin-top:32px">
+<div class="panel"><h3 class="h-card">Six-month plan: monthly searches by month</h3><p class="tile"><span class="s">All 107 topics, by the month they are planned for</span></p><div class="bars" id="b1"><div><span>December</span><i style="width:3.7%"></i><em>55,340</em></div><div><span>January</span><i style="width:58.3%"></i><em>861,270</em></div><div><span>February</span><i style="width:30.5%"></i><em>449,950</em></div><div><span>March</span><i style="width:44.5%"></i><em>656,780</em></div><div><span>April</span><i style="width:100.0%"></i><em>1,476,070</em></div><div><span>May</span><i style="width:20.4%"></i><em>300,470</em></div></div><p class="note">December has 7 topics; January to May have 20 each. June still needs about 20 topics.</p></div>
+<div class="panel"><h3 class="h-card">Next three months: monthly searches by topic group</h3><p class="tile"><span class="s">59 articles still to publish</span></p><div class="bars" id="b2"><div><span>Bone Health</span><i style="width:100.0%"></i><em>628,650</em></div><div><span>Hair Health</span><i style="width:59.7%"></i><em>375,280</em></div><div><span>Metabolic Health</span><i style="width:53.0%"></i><em>333,130</em></div><div><span>Hormonal Health</span><i style="width:47.2%"></i><em>296,960</em></div><div><span>Iron &amp; B Vitamins</span><i style="width:41.0%"></i><em>257,700</em></div><div><span>Muscle &amp; Strength</span><i style="width:9.8%"></i><em>61,600</em></div><div><span>GLP-1 Nutrition</span><i style="width:1.0%"></i><em>6,230</em></div><div><span>Vitamin Routine</span><i style="width:0.5%"></i><em>2,910</em></div></div></div>
+</div>
+<p class="note">Search volume is the combined monthly volume of the keywords grouped on each page. It shows how much demand a topic has, not a traffic forecast.</p>
+
+<div class="sub"><h3 class="h-sec">Every article leads somewhere useful</h3><div class="prose"><p>Each topic group sends readers to the collection or product that fits it, through the promotion block in the new article template.</p></div>
+<div class="card mt"><div class="tw"><table class="gap"><thead><tr><th>Topic group</th><th class="n">Articles</th><th>Sends readers to</th></tr></thead><tbody>
+<tr><td>Bone Health</td><td class="n">14</td><td>D Vitamins and Calcium collections</td></tr>
+<tr><td>Hair Health</td><td class="n">11</td><td>Hair Health+ and Biotin products</td></tr>
+<tr><td>Hormonal Health</td><td class="n">10</td><td>Hormonal Balance+ and OvaSync products</td></tr>
+<tr><td>Iron &amp; B Vitamins</td><td class="n">8</td><td>Iron Plus Vitamin C product and B Vitamins collection</td></tr>
+<tr><td>Muscle &amp; Strength</td><td class="n">7</td><td>HMB Muscle Shield product</td></tr>
+<tr><td>Metabolic Health</td><td class="n">5</td><td>Daily Health collection</td></tr>
+<tr><td>GLP-1 Nutrition</td><td class="n">3</td><td>GLP-1 collection</td></tr>
+<tr><td>Vitamin Routine</td><td class="n">1</td><td>Multivitamins collection</td></tr>
+<tr class="hl"><td>Total</td><td class="n">59</td><td></td></tr></tbody></table></div></div></div>
+
+<div class="sub"><h3 class="h-sub">What every article includes</h3><ul class="checks mt2" style="max-width:860px">
+<li><p><b>A direct answer at the top,</b> which readers see first and AI assistants can quote.</p></li>
+<li><p><b>A named author and linked sources</b> for health statements.</p></li>
+<li><p><b>Links to one matching collection or product</b> and to related articles.</p></li></ul></div>
+
+<div class="sub"><h3 class="h-sec">The topics</h3><div class="prose" style="margin-bottom:28px"><p>Any December topics not yet live are published first. One January topic, “can i take iron and vitamin c together”, is already published and not listed.</p></div>
+<details class="card" open><summary>January <span>19 articles · 855,730 monthly searches</span></summary><div class="tw"><table class="wide"><thead><tr><th>Topic</th><th>Topic group</th><th>Format</th><th class="n">Monthly searches</th></tr></thead><tbody><tr><td>glp-1 recipes</td><td>GLP-1 Nutrition</td><td>Keyword hub</td><td class="n">3,850</td></tr><tr><td>k2 d3 vitamin supplement</td><td>Bone Health</td><td>Product-led guide</td><td class="n">183,770</td></tr><tr><td>best supplements to take while on glp 1</td><td>Metabolic Health</td><td>Listicle</td><td class="n">2,280</td></tr><tr><td>telogen effluvium causes</td><td>Hair Health</td><td>Guide</td><td class="n">306,620</td></tr><tr><td>best time to take vitamin d3 and k2</td><td>Bone Health</td><td>Guide</td><td class="n">1,920</td></tr><tr><td>low ferritin meaning</td><td>Iron &amp; B Vitamins</td><td>Guide</td><td class="n">104,350</td></tr><tr><td>spotting between periods</td><td>Hormonal Health</td><td>Guide</td><td class="n">35,550</td></tr><tr><td>bmd bone mineral density</td><td>Bone Health</td><td>Guide</td><td class="n">56,130</td></tr><tr><td>can low ferritin cause hair loss</td><td>Hair Health</td><td>Guide</td><td class="n">2,520</td></tr><tr><td>glp-1 hair loss</td><td>Hair Health</td><td>Guide</td><td class="n">20,340</td></tr><tr><td>weight gain from hormone imbalance</td><td>Hormonal Health</td><td>Guide</td><td class="n">4,670</td></tr><tr><td>pms symptoms</td><td>Hormonal Health</td><td>Guide</td><td class="n">52,430</td></tr><tr><td>calcium citrate vs calcium carbonate</td><td>Bone Health</td><td>Comparison</td><td class="n">31,520</td></tr><tr><td>vitamin d3 k2 best brand</td><td>Bone Health</td><td>Listicle</td><td class="n">400</td></tr><tr><td>body composition</td><td>Muscle &amp; Strength</td><td>Guide</td><td class="n">30,800</td></tr><tr><td>muscle recovery supplement</td><td>Muscle &amp; Strength</td><td>Listicle</td><td class="n">10,020</td></tr><tr><td>can i take 5000 iu of vitamin d3 everyday</td><td>Bone Health</td><td>Guide</td><td class="n">4,500</td></tr><tr><td>best calcium citrate supplement</td><td>Bone Health</td><td>Listicle</td><td class="n">1,610</td></tr><tr><td>vitamin d3 supplement for hair growth</td><td>Bone Health</td><td>Guide</td><td class="n">2,450</td></tr></tbody></table></div></details><details class="card"><summary>February <span>20 articles · 449,950 monthly searches</span></summary><div class="tw"><table class="wide"><thead><tr><th>Topic</th><th>Topic group</th><th>Format</th><th class="n">Monthly searches</th></tr></thead><tbody><tr><td>vegan hair growth supplements</td><td>Hair Health</td><td>Listicle</td><td class="n">10,330</td></tr><tr><td>do insulin resistance cause weight gain</td><td>Metabolic Health</td><td>Guide</td><td class="n">36,080</td></tr><tr><td>vitamin b1 thiamine deficiency symptoms</td><td>Iron &amp; B Vitamins</td><td>Guide</td><td class="n">36,010</td></tr><tr><td>b12 supplements for hair growth</td><td>Hair Health</td><td>Guide</td><td class="n">2,410</td></tr><tr><td>metabolic supplements</td><td>Metabolic Health</td><td>Keyword hub</td><td class="n">4,070</td></tr><tr><td>calcium hmb supplement</td><td>Muscle &amp; Strength</td><td>Guide</td><td class="n">3,610</td></tr><tr><td>best supplement for hormone imbalance</td><td>Hormonal Health</td><td>Listicle</td><td class="n">760</td></tr><tr><td>eggs for muscle recovery</td><td>Muscle &amp; Strength</td><td>Guide</td><td class="n">1,310</td></tr><tr><td>how to get enough fiber on glp 1</td><td>GLP-1 Nutrition</td><td>Guide</td><td class="n">1,990</td></tr><tr><td>bariatric high protein recipes</td><td>Muscle &amp; Strength</td><td>Listicle</td><td class="n">1,840</td></tr><tr><td>can losing weight cause hair loss</td><td>Hair Health</td><td>Guide</td><td class="n">18,970</td></tr><tr><td>hair loss hormonal</td><td>Hair Health</td><td>Guide</td><td class="n">4,270</td></tr><tr><td>best supplements for glp 1 hair loss</td><td>Hair Health</td><td>Listicle</td><td class="n">940</td></tr><tr><td>vitamin d3 supplement for men</td><td>Bone Health</td><td>Guide</td><td class="n">5,400</td></tr><tr><td>pills for muscle recovery</td><td>Muscle &amp; Strength</td><td>Guide</td><td class="n">8,100</td></tr><tr><td>b1 vs b6 vs b12</td><td>Iron &amp; B Vitamins</td><td>Comparison</td><td class="n">3,200</td></tr><tr><td>telogen effluvium vs androgenetic alopecia</td><td>Hair Health</td><td>Comparison</td><td class="n">1,700</td></tr><tr><td>vitamin d3 supplement for adults</td><td>Bone Health</td><td>Product-led guide</td><td class="n">247,900</td></tr><tr><td>what is dangerously low ferritin levels</td><td>Iron &amp; B Vitamins</td><td>Guide</td><td class="n">7,740</td></tr><tr><td>vitamin d3 5 000 iu</td><td>Bone Health</td><td>Guide</td><td class="n">53,320</td></tr></tbody></table></div></details><details class="card"><summary>March <span>20 articles · 656,780 monthly searches</span></summary><div class="tw"><table class="wide"><thead><tr><th>Topic</th><th>Topic group</th><th>Format</th><th class="n">Monthly searches</th></tr></thead><tbody><tr><td>best iron supplement low ferritin</td><td>Iron &amp; B Vitamins</td><td>Listicle</td><td class="n">60,090</td></tr><tr><td>glp-1 dinner recipes</td><td>GLP-1 Nutrition</td><td>Listicle</td><td class="n">390</td></tr><tr><td>how to balance hormone imbalance naturally</td><td>Hormonal Health</td><td>Guide</td><td class="n">7,060</td></tr><tr><td>hormone imbalance</td><td>Hormonal Health</td><td>Guide</td><td class="n">23,340</td></tr><tr><td>what is a hormonal acne</td><td>Hormonal Health</td><td>Guide</td><td class="n">2,100</td></tr><tr><td>glp 1 bone density</td><td>Bone Health</td><td>Guide</td><td class="n">3,670</td></tr><tr><td>glp 1 hair loss treatment</td><td>Hair Health</td><td>Guide</td><td class="n">4,210</td></tr><tr><td>can low ferritin cause weight gain</td><td>Iron &amp; B Vitamins</td><td>Guide</td><td class="n">1,720</td></tr><tr><td>best multivitamin with iron</td><td>Vitamin Routine</td><td>Listicle</td><td class="n">2,910</td></tr><tr><td>anovulation</td><td>Hormonal Health</td><td>Guide</td><td class="n">18,590</td></tr><tr><td>insulin resistance: symptoms</td><td>Metabolic Health</td><td>Guide</td><td class="n">108,740</td></tr><tr><td>ferritin low iron normal</td><td>Iron &amp; B Vitamins</td><td>Guide</td><td class="n">7,770</td></tr><tr><td>best vitamin d3 and k2 supplement 5000 iu</td><td>Bone Health</td><td>Listicle</td><td class="n">530</td></tr><tr><td>magnesium muscle recovery</td><td>Muscle &amp; Strength</td><td>Guide</td><td class="n">5,920</td></tr><tr><td>menstrual cycle stress</td><td>Hormonal Health</td><td>Guide</td><td class="n">1,450</td></tr><tr><td>heavy periods menorrhagia</td><td>Hormonal Health</td><td>Guide</td><td class="n">151,010</td></tr><tr><td>calcium deficiency</td><td>Bone Health</td><td>Guide</td><td class="n">35,530</td></tr><tr><td>hair shedding vs hair loss</td><td>Hair Health</td><td>Comparison</td><td class="n">2,970</td></tr><tr><td>ferritin low symptoms</td><td>Iron &amp; B Vitamins</td><td>Guide</td><td class="n">36,820</td></tr><tr><td>insulin-resistance</td><td>Metabolic Health</td><td>Guide</td><td class="n">181,960</td></tr></tbody></table></div></details>
+<p class="note">April and May have 20 topics each, already selected. April is the largest month, led by “vitamin d3 vs vitamin d2” (394,610 monthly searches) and “vitamin d3 what is it” (318,540).</p></div>
+</div></section>
+
+<section class="mist" id="templates"><div class="wrap"><span class="pill">Step 2</span><h2 class="h-part">Blog templates</h2>
+<div class="prose"><p>Four templates improve every article at once: the 141 covered by our <a href="https://flyrank-plans.vercel.app/barimelts-blog-plan.html">blog audit</a> and everything we publish next. They help search engines and AI assistants read the content, and give readers a clear next step.</p></div>
+<div class="g4" style="margin-top:32px">
+<a class="card" href="#t-resources"><p class="eye">Visibility</p><h3 class="h-card">Resources page</h3><p>One home for every blog, linked from the main menu.</p></a>
+<a class="card" href="#t-blog"><p class="eye">Visibility</p><h3 class="h-card">Blog page</h3><p>A clear front page for each blog and its articles.</p></a>
+<a class="card" href="#t-author"><p class="eye">Trust</p><h3 class="h-card">Author pages</h3><p>A list of all authors and a profile for each one.</p></a>
+<a class="card" href="#t-article"><p class="eye">Conversions</p><h3 class="h-card">Article page</h3><p>Answers up front and a clear path to a product.</p></a></div>
+<div class="pair tpl" id="t-resources"><div><p class="eye">Template 1 · Visibility</p><h3 class="h-sec">Resources page</h3><div class="prose"><p>One page that brings every Barimelts blog together, so readers, Google and AI assistants can reach all of them.</p></div><p class="now"><b>Today:</b> the main menu links to one blog only, so articles in the others are hard to find.</p><ol class="steps mt"><li><p><b>A link in the main menu,</b> so the page is one click from anywhere on the site.</p></li><li><p><b>Breadcrumbs and a short intro</b> that explain where readers are and what they will find.</p></li><li><p><b>Search across all blogs,</b> showing articles only.</p></li><li><p><b>A navigation bar</b> that links every live blog.</p></li><li><p><b>The latest posts from each blog,</b> updated automatically.</p></li><li><p><b>Room to grow:</b> new blogs are added as they launch.</p></li></ol></div><div class="panel"><h4 class="h-card">New Resources page</h4><div class="mock" role="img" aria-label="Layout of the Resources page, top to bottom: breadcrumbs, page title, intro, article search, links to every blog, then each blog with its latest posts."><div class="b new ">Home › Resources</div><div class="b new t">Resources</div><div class="b new ">Intro: what readers will find here</div><div class="b new ">Search all articles</div><div class="b new ">Links to every blog</div><div class="b new ">Our Blog: latest posts<div class="row"><u></u><u></u><u></u></div></div><div class="b new ">Hair Health: latest posts<div class="row"><u></u><u></u><u></u></div></div><div class="b new ">Bone Health: latest posts<div class="row"><u></u><u></u><u></u></div></div></div><div class="key"><span class="k1">Added or improved</span><span>Already there</span></div></div></div><div class="pair tpl" id="t-blog"><div><p class="eye">Template 2 · Visibility</p><h3 class="h-sec">Blog page</h3><div class="prose"><p>The front page of each blog. It tells search engines what the blog covers and helps readers find the right article.</p></div><p class="now"><b>Today:</b> no intro, breadcrumbs or structured data, and the search returns products as well as articles.</p><ol class="steps mt"><li><p><b>Clear H1 and short intro</b> written for each blog.</p></li><li><p><b>Featured post</b> at the top, followed by the latest articles.</p></li><li><p><b>Dates and authors</b> on every article card.</p></li><li><p><b>Blog-only search</b> and page links that Google can follow.</p></li><li><p><b>Breadcrumbs and structured data</b> for the blog and its articles.</p></li></ol></div><div class="panel"><h4 class="h-card">New blog page</h4><div class="mock" role="img" aria-label="Layout of the blog page, top to bottom: breadcrumbs, title, intro, blog search, featured post, latest articles with dates and authors, page links."><div class="b new ">Home › Resources › Blog</div><div class="b new t">Blog title</div><div class="b new ">Intro: what this blog covers</div><div class="b new ">Search this blog</div><div class="b new img">Featured post</div><div class="b new ">Latest articles, with dates and authors<div class="row"><u></u><u></u><u></u></div></div><div class="b new ">Page 1, 2, 3</div></div><div class="key"><span class="k1">Added or improved</span><span>Already there</span></div></div></div><div class="pair tpl" id="t-author"><div><p class="eye">Template 3 · Trust and visibility</p><h3 class="h-sec">Author pages</h3><div class="prose"><p>Two connected pages that show who writes the advice. This matters most on health topics, where readers and Google both look for real expertise.</p></div><p class="now"><b>Today:</b> 58 of 141 articles are credited to brand or default accounts, and no author has a profile.</p><h4 class="h-card mt">All authors page</h4><ul class="checks mt2"><li><p>Every author with photo, name and role</p></li><li><p>Links to each profile</p></li></ul><h4 class="h-card mt">Author profile page</h4><ul class="checks mt2"><li><p>Name, role, photo, short bio and social links</p></li><li><p>A list of the author's articles</p></li><li><p>Linked from every byline, with matching structured data</p></li></ul></div><div class="panel"><h4 class="h-card">All authors page</h4><div class="mock" role="img" aria-label="Layout of the all authors page: title and a grid of authors with photo, name and role."><div class="b new t">Our authors</div><div class="b new ">Photo, name and role<div class="row"><u></u><u></u><u></u></div></div></div><div style="height:24px"></div><h4 class="h-card">Author profile page</h4><div class="mock" role="img" aria-label="Layout of an author profile: photo, name and role, bio and social links, list of articles."><div class="two"><div class="b new img">Photo</div><div><div class="b new t">Name</div><div class="b new ">Role</div></div></div><div class="b new ">Short bio and social links</div><div class="b new ">Articles by this author<div class="row"><u></u><u></u><u></u></div></div></div><div class="key"><span class="k1">Added or improved</span><span>Already there</span></div></div></div><div class="pair tpl" id="t-article"><div><p class="eye">Template 4 · Conversions and visibility</p><h3 class="h-sec">Article page</h3><div class="prose"><p>The most important template for sales, because it links each article to what the reader may want to buy.</p></div><p class="now"><b>Today:</b> 87 of 141 articles have no product or collection link beyond the newsletter signup.</p><ol class="steps mt"><li><p><b>Matching collection and product carousel,</b> placed inside the article.</p></li><li><p><b>Short summary</b> under the title that answers the question.</p></li><li><p><b>Table of contents</b> built from the headings.</p></li><li><p><b>Named author and dates,</b> including when the article was last updated.</p></li><li><p><b>Breadcrumbs and article structured data</b> with author, publisher, image and dates.</p></li><li><p><b>Image fixes:</b> set sizes and secure sharing images.</p></li></ol></div><div class="panel"><h4 class="h-card">New article page</h4><div class="mock" role="img" aria-label="Layout of the new article page, top to bottom: breadcrumbs, title, summary, author and dates, featured image, table of contents, article text, matching collection with products, author box, newsletter signup."><div class="b new ">Home › Resources › Blog › Article</div><div class="b t">Article title</div><div class="b new ">Summary: the answer in one or two sentences</div><div class="b new ">Author, published and updated dates</div><div class="b img">Featured image</div><div class="b new ">Table of contents</div><div class="b ">Article text</div><div class="b new ">Matching collection<div class="row"><u></u><u></u><u></u></div></div><div class="b ">Article text</div><div class="b new ">Author box</div><div class="b ">Newsletter signup</div></div><div class="key"><span class="k1">Added or improved</span><span>Already there</span></div></div></div>
+</div></section>
+
+<section class="white" id="cleanup"><div class="wrap"><span class="pill">Step 3</span><h2 class="h-part">Site structure cleanup</h2>
+<div class="prose"><p>When several pages target the same keyword, they compete with each other and split links and clicks. This is keyword cannibalization. The cleanup leaves one clear page for each search.</p></div>
+<div class="g2" style="margin-top:32px;grid-template-columns:minmax(0,1fr)"><div class="panel"><h3 class="h-card">URLs in the sitemap</h3><div class="vs"><span class="big off">293</span><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13h20M15 5l8 8-8 8"/></svg><span class="big">199</span></div><p>63 redirects, 24 noindexes and 11 deletions. Pages need the most work: only 20 of 78 should stay in search.</p></div></div>
+<div class="card mt2"><h3 class="h-card">What happens to each type of page</h3><div class="tw"><table style="min-width:520px"><thead><tr><th>Page type</th><th class="n">Now</th><th class="n">Keep</th><th class="n">Redirect</th><th class="n">Noindex</th><th class="n">Delete</th></tr></thead><tbody>
+<tr><td>Collections</td><td class="n">30</td><td class="n">22</td><td class="n">5</td><td class="n">3</td><td class="n">0</td></tr><tr><td>Products</td><td class="n">28</td><td class="n">27</td><td class="n">0</td><td class="n">1</td><td class="n">0</td></tr><tr><td>Pages</td><td class="n">78</td><td class="n">20</td><td class="n">35</td><td class="n">12</td><td class="n">11</td></tr><tr><td>Blogs and articles</td><td class="n">157</td><td class="n">126</td><td class="n">23</td><td class="n">8</td><td class="n">0</td></tr><tr class="hl"><td>Total</td><td class="n">293</td><td class="n">195</td><td class="n">63</td><td class="n">24</td><td class="n">11</td></tr></tbody></table></div><p class="note">Four of the 35 page redirects first become blog articles, which brings the final count to 199.</p></div>
+
+<div class="sub"><h3 class="h-sec">Collections</h3><div class="prose"><p>Duplicate collections redirect to the stronger page. Promotional collections stay live for shoppers but get a noindex, so they stop competing for the same keywords.</p></div>
+<div class="g2 mt"><div class="card"><h4 class="h-card">Redirect</h4><div class="tw"><table><thead><tr><th>From</th><th>To</th></tr></thead><tbody><tr><td>Subscription</td><td>Subscribe and Save</td></tr><tr><td>Top 5 Products</td><td>Best Sellers</td></tr><tr><td>Iron Plus Vitamin C (one product)</td><td>Iron Plus Vitamin C product page</td></tr><tr><td>Heart &amp; Metabolic Health Support</td><td>Daily Health</td></tr><tr><td>Featured (empty)</td><td>Best Sellers</td></tr></tbody></table></div></div>
+<div class="card"><h4 class="h-card">Noindex</h4><div class="tw"><table><thead><tr><th>Collection</th><th>Why</th></tr></thead><tbody><tr><td>Black Friday Cyber Monday sale</td><td>Seasonal, still live after the sale</td></tr><tr><td>The Sleeve Dietitian x Barimelts</td><td>Influencer giveaway with regular products</td></tr><tr><td>The Replenishment Trio</td><td>Campaign page with three products</td></tr></tbody></table></div><p class="note">Every new promotional collection gets a noindex on the day it is created.</p></div></div></div>
+
+<div class="sub"><h3 class="h-sec">Products, pages and articles</h3><ul class="checks mt" style="max-width:860px">
+<li><p><b>Products:</b> we found no duplicate product pages. One promotional sample pack gets a noindex, the misspelled GLP-1 pack address is corrected, and six sold-out bundles are either restocked or redirected.</p></li>
+<li><p><b>Pages:</b> old ad landing pages redirect to the matching collection or product. Sign-up and thank-you pages get a noindex. Blank pages are deleted.</p></li>
+<li><p><b>Articles:</b> 23 overlapping articles merge into a stronger one on the same topic. Seven empty blogs stay out of search until they have articles.</p></li>
+<li><p><b>Links:</b> five internal link targets lead to missing pages. The most urgent is in the GLP-1 guide, which is linked from the site-wide menu.</p></li></ul></div>
+
+<div class="sub"><h3 class="h-sub">How we do it safely</h3><ol class="steps"><li><p><b>Check first.</b> We review clicks, backlinks and active campaigns for every page on the list.</p></li><li><p><b>Agree the list</b> with Barimelts before anything changes.</p></li><li><p><b>Move useful content,</b> then publish the redirects and noindexes.</p></li><li><p><b>Update menus and internal links</b> so they point straight to the pages that stay.</p></li></ol></div>
+</div></section>
+
+<section class="paper" id="optimize"><div class="wrap"><span class="pill">Steps 4 and 5</span><h2 class="h-part">Collections, then product pages</h2>
+<div class="prose"><p>Collections win the broad category search. Product pages win the specific one and close the sale. We start with collections because they sit on the path most buyers take, and they pass visitors and authority to every product they list.</p></div>
+<div class="g2" style="margin-top:32px"><div class="panel"><h3 class="h-card">Collections with an H1, breadcrumbs or structured data</h3><span class="big">0 of 31</span><p style="margin-top:12px">Without them, Google and AI assistants have little to tell them what each collection is about or which products belong to it.</p></div>
+<div class="panel"><h3 class="h-card">Time for the main content to load</h3><div class="bars"><div><span>Product pages</span><i style="width:100%"></i><em>6.89 s</em></div><div><span>Collections</span><i style="width:63%"></i><em>4.34 s</em></div><div><span>Google's target</span><i class="m" style="width:36.300%"></i><em>2.5 s</em></div></div><p class="note">Largest Contentful Paint. 26 of 28 product pages and 19 of 31 collections are slow.</p></div></div>
+</div></section>
+
+<section class="white" id="collections"><div class="wrap"><span class="pill">Step 4</span><h2 class="h-sec">Collections: where category searches should land</h2>
+<div class="prose"><p>A collection can rank for a whole group of keywords. A product page mostly ranks for its own name and close variants.</p></div>
+<div class="g3 mt"><div class="card"><p class="eye">Search</p><h3 class="h-sub">People shop by type</h3><p>Searches like “gastric sleeve vitamins” come from people comparing options. Google usually answers them with category pages, not single products.</p></div>
+<div class="card"><p class="eye">AI visibility</p><h3 class="h-sub">AI answers are lists</h3><p>Asked for the “best vitamins after gastric sleeve”, AI assistants list several options. A clear collection gives them the choices and the reasons.</p></div>
+<div class="card"><p class="eye">Conversions</p><h3 class="h-sub">Shoppers compare</h3><p>Visitors see the full range and choose what suits their surgery or stage. A better collection supports every product sale that starts there.</p></div></div>
+
+<div class="pair"><div><h3 class="h-sub">On-page: what we'll add</h3><ol class="steps">
+<li><p><b>Keyword map.</b> One main category keyword per collection, based on what already ranks. Product pages move off category terms.</p></li>
+<li><p><b>Meta title</b> of 50–60 characters, led by the keyword and a reason to choose Barimelts.</p></li>
+<li><p><b>Meta description</b> of 140–155 characters with the range and a clear next step.</p></li>
+<li><p><b>One H1</b> that names the category.</p></li>
+<li><p><b>Intro above the products:</b> who the range is for and how to choose, in one to three sentences.</p></li>
+<li><p><b>Buying guide below the products:</b> 300–600 words explaining the collection, including surgery stage, dosage and timing.</p></li>
+<li><p><b>Four to six FAQs</b> with short, direct answers, based on real searches.</p></li>
+<li><p><b>Internal links</b> to related collections and products, and from the menu, Resources page and matching articles.</p></li></ol></div>
+<div class="panel"><h4 class="h-card">Optimized collection page</h4><div class="mock" role="img" aria-label="Layout of an optimized collection page, top to bottom: breadcrumbs, heading 1, intro, product grid, buying guide, FAQs, related collections and products."><div class="b new ">Home › Collections › Gastric Sleeve Vitamins</div><div class="b new t">Gastric Sleeve Vitamins<small>Heading 1</small></div><div class="b new ">Intro: who it is for and how to choose</div><div class="b ">Product grid, as it is now<div class="row"><u></u><u></u><u></u></div><div class="row"><u></u><u></u><u></u></div></div><div class="b new ">Buying guide: the collection explained<small>What is in the range, how the products differ, and which suits each surgery stage</small></div><div class="b new ">FAQs</div><div class="b new ">Related collections and products<div class="row"><u></u><u></u><u></u></div></div></div><div class="key"><span class="k1">Added or improved</span><span>Already there</span></div></div></div>
+
+<div class="card sub"><h3 class="h-card">Technical: what we'll fix</h3><div class="tw"><table class="wide"><thead><tr><th style="width:34%">Issue</th><th style="width:14%">Collections</th><th>Fix</th></tr></thead><tbody>
+<tr><td>No H1 or heading structure</td><td class="nb">31 of 31</td><td>Collection name as the H1, with H2s for the intro, products, guide and FAQs</td></tr>
+<tr><td>No structured data</td><td class="nb">31 of 31</td><td>Collection page, product list, breadcrumb and FAQ data</td></tr>
+<tr><td>No breadcrumbs</td><td class="nb">31 of 31</td><td>Visible trail with matching structured data</td></tr>
+<tr><td>Little content AI can quote</td><td class="nb">31 of 31</td><td>Intro, clear sections and FAQs</td></tr>
+<tr><td>Heavy pages (401 KB of HTML, 42 CSS files)</td><td class="nb">31 of 31</td><td>Remove unused app code, combine CSS and move scripts to cached files</td></tr>
+<tr><td>Files Google needs are blocked in robots.txt</td><td class="nb">30 of 31</td><td>Unblock the CSS and JavaScript used to show the page</td></tr>
+<tr><td>Slow loading</td><td class="nb">19 of 31</td><td>Load the first image right away, set image sizes and delay non-critical scripts</td></tr>
+<tr><td>Missing meta description</td><td class="nb">3 of 31</td><td>Handled in the cleanup, which redirects or consolidates all three</td></tr>
+<tr><td>Product links use long collection addresses</td><td class="nb">All</td><td>Link straight to the main product address</td></tr></tbody></table></div></div>
+</div></section>
+
+<section class="mist" id="products"><div class="wrap"><span class="pill">Step 5</span><h2 class="h-sec">Product pages: where the purchase happens</h2>
+<div class="prose"><p>Product pages already bring more search clicks than any other page type. Once collections own the category terms, each product can focus on its own searches, such as “adek vitamins” or “iron with vitamin c”, without competing with the others.</p></div>
+<div class="g2 mt"><div class="card"><p class="eye">AI visibility</p><h3 class="h-sub">AI assistants use product data</h3><p>Shopping answers rely on price, availability, reviews and clear facts such as dosage, form, ingredients and who the product is for.</p></div><div class="card"><p class="eye">Conversions</p><h3 class="h-sub">Clear facts close the sale</h3><p>After surgery, shoppers need to know that a product suits them, how to take it and what is in it before they add it to the cart.</p></div></div>
+
+<div class="pair"><div><h3 class="h-sub">On-page: what we'll improve</h3><ol class="steps">
+<li><p><b>Keyword map.</b> Each product gets its own product-specific searches.</p></li>
+<li><p><b>Titles and descriptions</b> led by product type, form, dose and who it's for.</p></li>
+<li><p><b>One clear H1</b> with the product name.</p></li>
+<li><p><b>Short summary and benefits:</b> who it's for and why it suits bariatric patients.</p></li>
+<li><p><b>Full details:</b> dosage, how to take it, ingredients per serving, flavors and how it compares.</p></li>
+<li><p><b>Four to six FAQs</b> per product.</p></li>
+<li><p><b>Trust:</b> reviews, credentials, the satisfaction guarantee and a health disclaimer.</p></li>
+<li><p><b>“Often taken with” products,</b> such as calcium with D3.</p></li></ol></div>
+<div class="panel"><h4 class="h-card">Optimized product page</h4><div class="mock" role="img" aria-label="Layout of an optimized product page: breadcrumbs, product image, H1, summary, price and add to cart, benefits, dosage and ingredients, often taken with, FAQs, reviews and guarantee, health disclaimer."><div class="b new">Home › Collection › Product</div><div class="two"><div class="b img">Product image</div><div><div class="b new t">Product name</div><div class="b new">Who it's for</div><div class="b">Price, add to cart</div></div></div><div class="b new">Benefits</div><div class="b new">Dosage, ingredients and how to take it</div><div class="b new">Often taken with<div class="row"><u></u><u></u><u></u></div></div><div class="b new">FAQs</div><div class="b">Reviews</div><div class="b new">Guarantee and health disclaimer</div></div><div class="key"><span class="k1">Added or improved</span><span>Already there</span></div></div></div>
+
+<div class="card sub"><h3 class="h-card">Technical: what we'll fix</h3><div class="tw"><table class="wide"><thead><tr><th style="width:34%">Issue</th><th style="width:14%">Products</th><th>Fix</th></tr></thead><tbody>
+<tr><td>No breadcrumb data</td><td class="nb">28 of 28</td><td>Visible breadcrumbs with matching structured data</td></tr>
+<tr><td>No health disclaimer</td><td class="nb">28 of 28</td><td>One standard disclaimer block on every product</td></tr>
+<tr><td>Heavy pages (680 KB of HTML, 50 CSS files)</td><td class="nb">28 of 28</td><td>Remove unused apps and sections, combine CSS and move scripts to cached files</td></tr>
+<tr><td>Files Google needs are blocked in robots.txt</td><td class="nb">28 of 28</td><td>Unblock the CSS and JavaScript used to show the page</td></tr>
+<tr><td>Slow loading</td><td class="nb">26 of 28</td><td>Load the main image right away, set image sizes and delay review and app scripts</td></tr>
+<tr><td>Missing H1</td><td class="nb">6 of 28</td><td>Product name as the H1 in every template</td></tr>
+<tr><td>No product structured data</td><td class="nb">4 of 28</td><td>Price, availability, brand, reviews and barcode where available</td></tr>
+<tr><td>Slow first display (4.2 s)</td><td class="nb">3 of 28</td><td>Reduce the CSS that holds up the page</td></tr>
+<tr><td>Images without alt text</td><td class="nb">OvaSync</td><td>Describe the 48 images that have none</td></tr>
+<tr><td>Template code visible on the page</td><td class="nb">Multivitamin with Iron</td><td>Fix the template</td></tr>
+<tr><td>Internal link that redirects</td><td class="nb">Multivitamin with Iron</td><td>Link straight to the main product address</td></tr></tbody></table></div></div>
+</div></section>
+
+<section class="white" id="pages"><div class="wrap"><span class="pill">Step 6</span><h2 class="h-part">New pages</h2>
+<div class="prose"><p>We will build new pages for people who are close to buying but still have a question the site does not answer. Each one targets its own searches and leads straight to the right products. These are some of the best examples.</p></div>
+<div class="g3" style="margin-top:32px"><div class="card pg"><p class="eye">Interactive tool</p><h3 class="h-sub">Routine builder</h3><p>Visitors answer a few questions and get a daily vitamin schedule with a cart ready to buy. It makes a complicated routine simple.</p><p class="tg"><b>Targets:</b> people searching for a bariatric vitamin list or schedule.</p></div><div class="card pg"><p class="eye">Comparison</p><h3 class="h-sub">Brand comparison</h3><p>Barimelts next to other bariatric brands on iron, format and cost per day. It wins trust from people who are still deciding.</p><p class="tg"><b>Targets:</b> searches for other brands, and comparisons in AI answers.</p></div><div class="card pg"><p class="eye">Payment</p><h3 class="h-sub">FSA and HSA guide</h3><p>Explains what is eligible, how to pay and how to claim. It answers a common question before checkout, once eligibility is confirmed.</p><p class="tg"><b>Targets:</b> people searching for FSA and HSA eligible vitamins.</p></div></div>
+</div></section>
+
+<section class="mist" id="reddit"><div class="wrap"><span class="pill">Every week</span><h2 class="h-part">Reddit replies</h2>
+<div class="prose"><p>We find the threads where people ask about bariatric vitamins, GLP-1 nutrition and hair loss, and Barimelts answers them. Every reply is helpful first, and says so when it comes from someone at Barimelts.</p></div>
+<div class="g3" style="margin-top:32px"><div class="card"><p class="eye">Conversions</p><h3 class="h-sub">Buyers ask first</h3><p>People ask which vitamins to choose before they buy. A useful reply puts Barimelts in front of them while they decide.</p></div>
+<div class="card"><p class="eye">Search and AI</p><h3 class="h-sub">Threads get read</h3><p>Reddit threads often rank in Google and are quoted in AI answers. One good reply can keep being found for months.</p></div>
+<div class="card"><p class="eye">Reputation</p><h3 class="h-sub">Replies build trust</h3><p>Future customers read complaints too. A quick, helpful answer in public shows that Barimelts solves problems.</p></div></div>
+
+<div class="sub"><h3 class="h-sec">Who replies, and where</h3><div class="prose"><p>Different threads need different voices. The brand account handles brand mentions, and real people from the team handle advice.</p></div>
+<div class="card mt"><div class="tw"><table class="wide red"><thead><tr><th>Thread</th><th>Example</th><th>Who replies</th><th>How</th></tr></thead><tbody>
+<tr><td><b>Brand mentions</b></td><td>“Has anyone tried Barimelts?”</td><td>Brand account</td><td>Thank customers and answer product questions</td></tr>
+<tr><td><b>Complaints</b></td><td>“My order still hasn't arrived”</td><td>Brand account</td><td>Acknowledge the problem and move it to customer care</td></tr>
+<tr><td><b>Recommendations</b></td><td>“Best vitamins after gastric sleeve?”</td><td>Dietitian or team member</td><td>Answer the question first, then mention Barimelts with a disclosure where it fits</td></tr>
+<tr><td><b>General advice</b></td><td>“How do you remember all your vitamins?”</td><td>Dietitian or team member</td><td>Help without mentioning the brand</td></tr></tbody></table></div></div>
+<div class="card mt2"><h4 class="h-card">Communities to start with</h4><div class="comm"><div><p class="s">Bariatric surgery</p><p><b>r/gastricsleeve, r/GastricBypass, r/BariatricSurgery, r/wls</b></p></div><div><p class="s">GLP-1 medication</p><p><b>r/Semaglutide, r/Zepbound, r/Mounjaro</b></p></div><div><p class="s">Hair and hormones</p><p><b>r/HairLoss, r/PCOS</b></p></div></div><p class="note">We check each community's rules first. Where brands or staff are not welcome, we read and learn but do not post.</p></div></div>
+
+<div class="pair"><div><h3 class="h-sub">How it works</h3><ol class="steps">
+<li><p><b>Prepare the accounts.</b> We use established accounts where possible. New ones take part in general threads before they mention Barimelts.</p></li>
+<li><p><b>Find the threads.</b> Reddit Spy, our monitoring tool, surfaces new questions and brand mentions.</p></li>
+<li><p><b>Draft the replies.</b> Each one is written for that thread, using the full conversation.</p></li>
+<li><p><b>Review and post.</b> The account owner edits the draft and posts it in their own words.</p></li>
+<li><p><b>Follow up.</b> We answer questions that come back and pass complaints to customer care.</p></li>
+<li><p><b>Learn and report.</b> We track replies, responses and removals. Common questions become articles and FAQs.</p></li></ol></div>
+<div class="panel"><h4 class="h-card">What a good reply looks like</h4><div class="thread"><p class="who">Question in a bariatric community</p><p><b>Chewable vitamins make me feel sick after my sleeve. What else can I try?</b></p>
+<div class="ans"><p class="who">Reply from a team member</p><p>That's a common complaint. A different format can help, such as melts or small caplets. Some people also do better when they split their vitamins across the day. Keep calcium and iron at least two hours apart.</p><p class="hi">I work at Barimelts, so I'm biased, but we make melts for people who struggle with chewables.</p><p>Check with your dietitian before you switch.</p></div></div><div class="key"><span class="k1">Disclosure and brand mention</span></div><p class="note">Example only. A health expert reviews replies that give supplement advice.</p></div></div>
+
+<div class="sub"><h3 class="h-sub">Rules we follow</h3><div class="g2 rules mt2"><ul class="checks"><li><p><b>About 90% helpful, 10% promotional.</b> Most replies do not mention a product.</p></li><li><p><b>Always disclosed.</b> Anyone from Barimelts says so when they mention the brand.</p></li><li><p><b>No links unless someone asks.</b></p></li></ul><ul class="checks"><li><p><b>No votes or support between our accounts.</b> Reddit can ban accounts for it.</p></li><li><p><b>No copied replies.</b> Every answer is written for its thread.</p></li><li><p><b>No medical claims.</b> Personal medical questions go to the person's care team.</p></li></ul></div></div>
+</div></section>
+
+<section class="paper" id="conclusion"><div class="wrap"><h2 class="h-part">Conclusion</h2><div class="prose"><p>By the end of this plan, every important search should have one strong page, and every article should lead to something the reader can buy.</p></div>
+<div class="g3" style="margin-top:32px"><div class="card"><p class="eye">Visibility</p><h3 class="h-sub">Easier to find</h3><p>New articles, clearer collections and structured data give Google and AI assistants more to rank and quote.</p></div><div class="card"><p class="eye">Structure</p><h3 class="h-sub">One page per search</h3><p>Fewer, stronger pages stop competing with each other, so Google knows which one to show for each search.</p></div><div class="card"><p class="eye">Sales</p><h3 class="h-sub">Easier to buy</h3><p>Articles lead to collections, collections help shoppers choose, and product pages answer the last questions.</p></div></div></div></section>
+
+<section class="numbers" id="engine"><svg class="waves" viewBox="0 0 1600 1000" preserveAspectRatio="none" fill="none" stroke="#062b23" stroke-opacity=".055" stroke-width="1.4" aria-hidden="true"></svg><div class="wrap"><h2 class="h-part">A full organic growth engine, not just content</h2><div class="prose"><p>Content brings people in, but it is one part of the work. We cover every step between a search and an order, and each part makes the others stronger.</p></div>
+<div class="g2 eng"><div class="card"><p class="eye">Get found</p><h3 class="h-sub">Be there when people ask</h3><ul class="checks mt2"><li><p><b>Content and new pages</b> answer more searches.</p></li><li><p><b>Collections</b> target the broad category searches.</p></li><li><p><b>Reddit</b> adds helpful answers where customers talk.</p></li></ul></div>
+<div class="card"><p class="eye">Get understood</p><h3 class="h-sub">Make the site easy to read</h3><ul class="checks mt2"><li><p><b>Site cleanup</b> leaves one clear page per search.</p></li><li><p><b>Structured data</b> explains products, articles and authors.</p></li><li><p><b>Speed and code fixes</b> help pages load and be read.</p></li></ul></div>
+<div class="card"><p class="eye">Earn trust</p><h3 class="h-sub">Help people choose</h3><ul class="checks mt2"><li><p><b>Author pages</b> show who is behind the advice.</p></li><li><p><b>Buying guides and FAQs</b> make products easy to compare.</p></li><li><p><b>Reviews and disclaimers</b> support a confident decision.</p></li></ul></div>
+<div class="card"><p class="eye">Win the sale</p><h3 class="h-sub">Turn visits into orders</h3><ul class="checks mt2"><li><p><b>Article templates</b> lead readers to matching products.</p></li><li><p><b>Product pages</b> answer the last questions before buying.</p></li><li><p><b>“Often taken with” products</b> make it easy to add more.</p></li></ul></div></div></div></section>
+</main>
+<footer><div class="wrap"><div class="fcols"><div><svg class="logo" viewBox="0 0 962 317" role="img" aria-label="FlyRank AI"><use href="#logo"/></svg><p>Three-month search, AI and sales plan for Barimelts. December 2026.</p></div>
+<div><a href="#content">Content generation</a><a href="#templates">Blog templates</a><a href="#cleanup">Site structure cleanup</a></div><div><a href="#collections">Collections</a><a href="#products">Product pages</a><a href="#pages">New pages</a><a href="#reddit">Reddit replies</a></div></div>
+<div class="fend"><span>© 2026 FlyRank · <a href="https://flyrank.ai">flyrank.ai</a></span><span>Become the Answer.</span></div></div></footer>
+<script>
+{
+const path=(y,amp,ph,step)=>{let d='';for(let x=0;x<=1600;x+=step){const v=y+amp*Math.sin(x/260+ph)+amp*.5*Math.sin(x/470-ph*1.300);d+=(x?' L':'M')+x+' '+v.toFixed(1)}return `<path d="${d}"/>`};
+let f='';for(let i=0;i<26;i++)f+=path(30+i*i*.36+i*6.500,6+i*.9,i*.13,40);document.getElementById('field').innerHTML=f;
+for(const s of document.querySelectorAll('.waves')){let w='';for(let i=0;i<56;i++)w+=path(4+i*18,5,i*.22,80);s.innerHTML=w}
+const links=[...document.querySelectorAll('.links a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const mark=()=>{let k=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<200)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k))};
+addEventListener('scroll',mark,{passive:true});mark();
+const b=document.querySelector('.burger');b.addEventListener('click',e=>{if(e.target.closest('nav a'))b.open=false});
+}
+</script>
+</body></html>
